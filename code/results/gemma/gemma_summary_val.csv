@@ -1,0 +1,6 @@
+model,strategy,val_acc,no_answer
+gemma,direct,0.6961,0
+gemma,cot,0.8333,0
+gemma,pot,0.7974,0
+gemma,fewshot_cot,0.8922,0
+gemma,fewshot_pot,0.8595,0

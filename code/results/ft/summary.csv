@@ -1,0 +1,3 @@
+model,val_acc_cot,setup
+mamay_lora,0.9673,"Unsloth 4-bit, fp16, zero-shot cot, greedy, 306 val rows"
+mamay_base,0.8105,"Unsloth 4-bit, fp16, zero-shot cot, greedy, 306 val rows"

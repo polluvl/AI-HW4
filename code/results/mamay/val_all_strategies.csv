@@ -1,0 +1,307 @@
+id,skill,statement,answer,direct,ok_direct,cot,ok_cot,plan,ok_plan,pot,ok_pot,cot_code,ok_cot_code,fewshot_cot,ok_fewshot_cot,fewshot_pot,ok_fewshot_pot
+3982db,D-SUB,"Обчисли: 11,36 - 9,2",2.16,2.16,True,1.16,False,-7.84,False,2.16,True,2,False,2.16,True,2.16,True
+581dc2,U-TIME,Запиши в секундах: 11 хв 13 с.,673,673,True,673,True,673,True,673,True,673,True,673,True,673,True
+2dfcde,N-DIVREM,Знайди неповну частку від ділення 346 на 12.,28,28,True,25,False,28,True,28,True,173,False,28,True,28,True
+b21e45,F-MIXED,Запиши неправильний дріб 47/6 мішаним числом. Яка в нього дробова частина?,5/6,47/6,False,5/6,True,5/6,True,215/6,False,5/6,True,5/6,True,7,False
+aea3ba,EQ-ADD-SUB,Розв'яжи рівняння: x - 80 = 266,346,346,True,346,True,346,True,186,False,346,True,346,True,346,True
+e6f1cf,N-DIV-MULTI,Обчисли: 54416 : 8,6802,6802,True,6802,True,6801,False,6802,True,6802,True,6802,True,6802,True
+2f4d87,MOTION,Плавець пливе зі сталою швидкістю 41 м/хв. Яку відстань подолано за 11 хв? Відповідь дай у м.,451,451,True,451,True,451,True,451,True,451,True,451,True,451,True
+864889,U-MASS,Запиши в центнерах: 4 т 1 ц.,41,410,False,401,False,41,True,5,False,401,False,401,False,410,False
+a7d833,N-ADD-MULTI,Обчисли: 776 + 716,1492,1492,True,1492,True,1492,True,1492,True,1492,True,1492,True,1492,True
+b33a09,G-AREA,Площа квадрата дорівнює 144 см². Знайди довжину сторони.,12,12,True,12,True,12,True,288,False,12,True,12,True,12,True
+501430,G-VOL,"Об'єм прямокутного паралелепіпеда дорівнює 240 см³, площа його основи 30 см². Знайди висоту.",8,8,True,8,True,8,True,8,True,8,True,8,True,8,True
+4c180e,AVG,"У кількох відрах було води: 19 л, 20 л, 12 л, 13 л. Скільки літрів води в середньому було в одному відрі?",16,15,False,16,True,16,True,16,True,16,True,16,True,16,True
+cf69ce,F-REDUCE,Скороти дріб 4/12 повністю. Який чисельник має скорочений дріб?,1,1,True,1,True,1,True,1,True,1/3,False,1,True,1,True
+f20baa,EQ-ADD-SUB,Розв'яжи рівняння: x - 275 = 272,547,547,True,547,True,547,True,3,False,547,True,547,True,547,True
+ea1468,U-TIME,Запиши в хвилинах: 12 год 24 хв.,744,186,False,744,True,744,True,3/5,False,744,True,744,True,744,True
+160098,P-PCT,Довжина маршруту 170 км. Туристи вже пройшли 40% маршруту. Скільки кілометрів вони пройшли?,68,68,True,68,True,68,True,6800,False,68,True,68,True,6800,False
+193a1d,N-GCD,Знайди найбільший спільний дільник чисел 18 і 27.,9,9,True,3,False,3,False,9,True,27,False,27,False,9,True
+d3fff0,D-MUL10,"Обчисли: 7,277 : 100",0.07277,0.07277,True,0.7277,False,0.07277,True,0.07277,True,0.07277,True,0.07277,True,0.07277,True
+1d88e6,N-DIVREM,Знайди неповну частку від ділення 114 на 8.,14,14,True,14,True,14,True,14,True,14,True,14,True,14,True
+0412b9,EQ-MUL,Розв'яжи рівняння: 20 : x = 5,4,4,True,4,True,1/4,False,4,True,4,True,4,True,4,True
+f7a366,N-ROUND,Округли число 906647 до тисяч.,907000,907000,True,906000,False,90000,False,1000,False,907000,True,906000,False,1000,False
+080448,G-VOL,"Об'єм прямокутного паралелепіпеда дорівнює 210 дм³, площа його основи 35 дм². Знайди висоту.",6,6,True,6,True,1727/10000,False,6,True,6,True,6,True,6,True
+2c718e,G-VOL,"Об'єм прямокутного паралелепіпеда дорівнює 280 м³, площа його основи 70 м². Знайди висоту.",4,4,True,4,True,473/1000,False,2/35,False,4,True,4,True,4,True
+7d0248,N-ORDER,Обчисли: 22 + 3 × 3,31,31,True,31,True,31,True,31,True,31,True,31,True,31,True
+b9e511,D-SUB,"Обчисли: 22,31 - 12,4",9.91,9.91,True,9.91,True,0.91,False,9.91,True,10,False,9.91,True,9.91,True
+330d80,EQ-MUL,Розв'яжи рівняння: 88 : x = 11,8,8,True,8,True,8,True,8,True,8,True,8,True,8,True
+bf3fc9,WORD-1,У пачці було 599 аркушів. Для малювання використали 416 аркушів. Скільки аркушів залишилося?,183,183,True,183,True,183,True,183,True,183,True,183,True,183,True
+549813,N-DIV-MULTI,Обчисли: 1518 : 3,506,506,True,506,True,506,True,506,True,506,True,506,True,506,True
+84d9ab,N-DIV-MULTI,Обчисли: 2036 : 4,509,509,True,509,True,509,True,509,True,509,True,509,True,509,True
+582ad4,EQ-ADD-SUB,Розв'яжи рівняння: x + 23 = 40,17,17,True,17,True,17,True,17,True,17,True,17,True,17,True
+cd7276,MOTION,Велосипедист їде зі сталою швидкістю 18 км/год. Весь шлях становить 36 км. Скільки годин триває рух?,2,2,True,2,True,2,True,2,True,2,True,2,True,2,True
+e4a698,WORD-1,Для змагань підготували 448 м'ячів. Під час гри використали 339 м'ячів. Скільки м'ячів лишилося?,109,109,True,109,True,109,True,109,True,109,True,109,True,109,True
+5b3158,N-LCM,Знайди найменше спільне кратне чисел 36 і 45.,180,180,True,180,True,180,True,2,False,64,False,180,True,2,False
+b89aa4,D-SUB,"Обчисли: 26,11 - 13,3",12.81,12.81,True,12.81,True,12.81,True,12.81,True,2,False,12.81,True,12.81,True
+9f8abc,N-POWER,Обчисли: 2³ + 26,34,34,True,34,True,34,True,34,True,34,True,34,True,34,True
+8234ef,N-MUL-MULTI,Обчисли: 59 × 24,1416,1416,True,1416,True,1632,False,1416,True,1416,True,1416,True,1416,True
+d6986e,EQ-ADD-SUB,Розв'яжи рівняння: 379 + x = 811,432,432,True,432,True,0,False,432,True,432,True,432,True,432,True
+a55020,U-MASS,Переведи 42 кг у грами.,42000,42000,True,42000,True,42000,True,42000,True,42000,True,42000,True,42000,True
+e4e7dc,WORD-1,"На складі було 603 стільці, а потім привезли ще 105 стільців. Скільки стільців стало на складі?",708,708,True,708,True,708,True,708,True,708,True,708,True,708,True
+f4e2ea,D-ADD,"Обчисли: 8,6 + 8,9",17.5,17.5,True,17.5,True,17.5,True,17.5,True,17.5,True,17.5,True,17.5,True
+84a94d,WORD-1,"Висота першої вежі 848 м, а висота другої вежі 531 м. На скільки метрів друга вежа нижча?",317,317,True,317,True,317,True,317,True,317,True,317,True,317,True
+7879e9,WORD-2,"Купили 12 пакетів. У кожному пакеті є 3 яблука, а ще окремо є 29 яблук. Скільки всього яблук?",65,135,False,65,True,65,True,65,True,65,True,65,True,65,True
+94996a,N-DIVTEST,"Скільки з чисел 250, 453, 603, 449, 517, 658, 376, 221 діляться на 3?",2,4,False,221,False,2,True,2,True,2,True,2,True,2,True
+eb461d,U-MASS,Переведи 17000 кг у тонни.,17,17,True,17,True,17,True,17,True,17,True,17,True,17,True
+44c5dd,N-ORDER,Обчисли: 72 - 8 × 5,32,38,False,32,True,32,True,32,True,32,True,32,True,32,True
+d4e520,N-DIV-MULTI,Обчисли: 1236 : 6,206,206,True,206,True,206,True,206,True,206,True,206,True,206,True
+e5eab8,EQ-MUL,Розв'яжи рівняння: 14 × x = 378,27,27,True,27,True,27,True,27,True,27,True,27,True,27,True
+b88fb0,WORD-1,У кожному ряду актової зали є 24 стільці. Усього є 3 ряди. Скільки стільців у залі?,72,72,True,72,True,72,True,72,True,216,False,72,True,72,True
+a97fee,N-DIV-MULTI,Обчисли: 2709 : 3,903,903,True,903,True,903,True,903,True,903,True,903,True,903,True
+7244f7,P-PCT,"Знижка становить 40% від ціни, і це 98 грн. Скільки гривень коштував товар без знижки?",245,245/2,False,16333/100,False,245,True,490/3,False,3/5,False,245,True,490/3,False
+fadb89,N-ADD-MULTI,Обчисли: 268 + 392,660,660,True,660,True,660,True,660,True,660,True,660,True,660,True
+283a75,G-PERIM,Периметр квадрата дорівнює 124 мм. Знайди довжину сторони.,31,31,True,31,True,31,True,496,False,31,True,31,True,496,False
+eb436d,F-MIXED,Виділи цілу частину неправильного дробу 149/12.,12,13,False,12,True,12,True,12,True,12,True,12,True,12,True
+4dd75f,N-ORDER,Обчисли: 74 + 6 × 3,92,87,False,92,True,92,True,92,True,92,True,92,True,92,True
+3630bd,F-MIXED,Виділи цілу частину неправильного дробу 81/8.,10,10,True,10,True,10,True,10,True,10,True,10,True,10,True
+1206be,D-MUL10,Обчисли: 138 : 10,69/5,69/5,True,69/5,True,69/5,True,69/5,True,69/5,True,69/5,True,69/5,True
+2fec42,N-SUB-MULTI,Обчисли: 943 - 258,685,685,True,685,True,685,True,685,True,685,True,685,True,685,True
+f0b2a5,N-DIVTEST,"Скільки з чисел 250, 317, 243, 612, 948, 352, 420, 729 діляться на 9?",3,4,False,3,True,3,True,3,True,3,True,3,True,3,True
+8aaaf2,N-DIVREM,Знайди остачу від ділення 65 на 3.,2,2,True,2,True,5,False,2,True,2,True,2,True,2,True
+63a362,N-MUL-MULTI,Обчисли: 244 × 42,10248,10288,False,8064,False,10248,True,10248,True,10248,True,10080,False,10248,True
+28c333,N-POWER,Обчисли: 4⁴ - 15,241,63,False,241,True,241,True,241,True,241,True,241,True,241,True
+69fd7f,N-DIVTEST,"Скільки з чисел 725, 157, 777, 355, 890, 684, 422, 781 діляться на 5?",3,4,False,3,True,3,True,3,True,3/8,False,3,True,3,True
+010e7b,MOTION,Потяг рухається зі сталою швидкістю 93 км/год. Весь шлях становить 279 км. Скільки годин триває рух?,3,3,True,3,True,3,True,3,True,3,True,3,True,3,True
+c1611e,U-MASS,Переведи 21 т у центнери.,210,210,True,21,False,210,True,2100,False,2100,False,2100,False,21/10,False
+959807,N-LCM,Знайди найменше спільне кратне чисел 15 і 10.,30,30,True,30,True,15,False,2,False,5,False,30,True,2,False
+dd9a7e,N-DIVTEST,"Скільки з чисел 159, 622, 772, 415, 732, 699, 395, 645 діляться на 2?",3,4,False,3,True,3,True,3,True,3,True,3,True,3,True
+426438,N-DIVREM,Знайди неповну частку від ділення 121 на 9.,13,13,True,13,True,13,True,13,True,13,True,13,True,13,True
+8658a0,EQ-ADD-SUB,Розв'яжи рівняння: x - 264 = 255,519,519,True,519,True,519,True,519,True,519,True,519,True,519,True
+9a6aa6,N-LCM,Знайди найменше спільне кратне чисел 20 і 28.,140,140,True,560,False,140,True,28,False,560,False,140,True,28,False
+ce2eda,P-PCT,Ціна товару 760 грн. Знижка становить 40% від ціни. Скільки гривень становить знижка?,304,304,True,304,True,456,False,304,True,456,False,304,True,304,True
+858508,WORD-1,Один зошит коштує 52 грн. Скільки гривень треба заплатити за 8 зошитів?,416,416,True,416,True,416,True,416,True,416,True,416,True,416,True
+306daf,P-PCT,"Туристи пройшли 20% маршруту, і це 148 км. Яка довжина всього маршруту в кілометрах?",740,700,False,740,True,74000,False,37/5,False,740,True,740,True,37/5,False
+a9f530,N-ADD-MULTI,Обчисли: 807 + 757,1564,1564,True,1634,False,1564,True,1564,True,1564,True,1634,False,1564,True
+d51560,U-TIME,Запиши в хвилинах: 12 год 52 хв.,772,772,True,772,True,772,True,16/15,False,772,True,772,True,772,True
+8586ab,F-REDUCE,Скороти дріб 45/54 повністю. Який знаменник має скорочений дріб?,6,3,False,2,False,6,True,5/6,False,5/6,False,6,True,6,True
+650f9d,P-PCT,Знайди 25% від числа 552.,138,138,True,138,True,138,True,13800,False,138,True,138,True,13800,False
+82438d,MOTION,Плавець пливе зі сталою швидкістю 34 м/хв. Весь шлях становить 748 м. Скільки хвилин триває рух?,22,22,True,22,True,22,True,11/17,False,22,True,22,True,22,True
+9c6396,D-MUL10,Обчисли: 926 : 1000,463/500,463/500,True,463/500,True,463/500,True,463/500,True,463/500,True,463/500,True,463/500,True
+4a2052,N-SUB-MULTI,Обчисли: 801 - 209,592,602,False,592,True,592,True,592,True,592,True,592,True,592,True
+1f3c42,N-ADD-MULTI,Обчисли: 139 + 524,663,663,True,663,True,663,True,663,True,663,True,663,True,663,True
+9d6cd5,N-GCD,Знайди найбільший спільний дільник чисел 70 і 80.,10,10,True,10,True,10,True,80,False,10,True,80,False,80,False
+f0437d,P-PCT,"Знижка становить 25% від ціни, і це 190 грн. Скільки гривень коштував товар без знижки?",760,760,True,25333/100,False,760,True,760,True,1,False,760,True,760,True
+452383,WORD-2,"Довжина стрічки 563 см. Спершу відрізали 273 см, а потім ще 223 см. Скільки сантиметрів стрічки лишилося?",67,63,False,67,True,67,True,67,True,67,True,67,True,67,True
+6d46c6,D-MUL10,"Обчисли: 6,954 × 10",69.54,69.54,True,69.54,True,695.4,False,69.54,True,69.54,True,69.54,True,69.54,True
+ce1075,D-ADD,"Обчисли: 6,3 + 5,9",12.2,12.2,True,12.2,True,11.2,False,12.2,True,2.5555555556,False,12.2,True,12.2,True
+77d74e,D-MUL10,"Обчисли: 5,688 × 10",56.88,56.88,True,56.88,True,568.8,False,56.88,True,56.88,True,56.88,True,56.88,True
+d325ec,N-GCD,Знайди найбільший спільний дільник чисел 60 і 75.,15,15,True,15,True,15,True,15,True,15,True,15,True,15,True
+bd0b9c,N-GCD,Знайди найбільший спільний дільник чисел 60 і 72.,12,12,True,12,True,12,True,12,True,12,True,72,False,12,True
+30092c,P-PCT,Знайди 75% від числа 744.,558,576,False,558,True,558,True,55800,False,558,True,558,True,55800,False
+b870e4,D-ADD,"Обчисли: 9,4 + 8,6",18,18,True,18,True,25.7,False,18,True,18,True,18,True,18,True
+77342c,D-SUB,"Обчисли: 26,93 - 10,1",16.83,16.83,True,16.83,True,10.1,False,16.83,True,16.83,True,16.83,True,16.83,True
+c44de1,N-DIV-MULTI,Обчисли: 20020 : 5,4004,4004,True,200002/5,False,4004,True,4004,True,4004,True,4004,True,4004,True
+2650b3,N-POWER,Обчисли: 2³ + 3,11,11,True,11,True,11,True,11,True,11,True,11,True,11,True
+f4039d,N-ROUND,Округли число 21816 до тисяч.,22000,22000,True,22000,True,20000,False,1000,False,22000,True,22000,True,1000,False
+c846f7,N-LCM,Знайди найменше спільне кратне чисел 16 і 10.,80,80,True,32,False,80,True,2,False,2,False,80,True,2,False
+039e25,D-ADD,"Обчисли: 9,6 + 9,5",19.1,19.1,True,18.1,False,28.7,False,19.1,True,19.1,True,19.1,True,19.1,True
+cda984,WORD-2,Продали 8 квитків для дітей по 21 грн і 11 квитків для дорослих по 40 грн. Скільки гривень виручили?,608,651,False,608,True,608,True,608,True,608,True,608,True,608,True
+82fc5b,G-PERIM,Периметр квадратної ділянки дорівнює 64 м. Знайди довжину сторони.,16,16,True,16,True,16,True,64,False,16,True,16,True,64,False
+a0ff79,AVG,"У кількох відрах було води: 2 л, 9 л, 13 л. Скільки літрів води в середньому було в одному відрі?",8,8,True,8,True,8,True,8,True,8,True,8,True,8,True
+208e7c,N-DIVREM,Знайди неповну частку від ділення 98 на 5.,19,19,True,19,True,19,True,19,True,19,True,19,True,19,True
+3c981c,N-GCD,Знайди найбільший спільний дільник чисел 80 і 112.,16,8,False,16,True,560,False,16,True,16,True,16,True,16,True
+573bd1,G-VOL,"Контейнер має форму прямокутного паралелепіпеда з довжиною 8 м, шириною 4 м і висотою 3 м. Знайди його об'єм.",96,96,True,96,True,96,True,96,True,96,True,96,True,96,True
+d0b638,N-DIV-MULTI,Обчисли: 606 : 2,303,303,True,303,True,303,True,303,True,303,True,303,True,303,True
+06f304,AVG,"Протягом кількох днів вимірювали довжину тіні дерева: 24 см, 27 см, 26 см, 35 см. Знайди середню довжину тіні в сантиметрах.",28,28,True,28,True,28,True,28,True,28,True,28,True,28,True
+98bc7f,N-DIVTEST,"Скільки з чисел 574, 979, 548, 434, 407, 450, 765, 520 діляться на 5?",3,4,False,3,True,3,True,3,True,3,True,3,True,3,True
+8b23f0,N-POWER,Обчисли: 12² + 40,184,164,False,184,True,184,True,184,True,184,True,184,True,184,True
+30e614,G-VOL,"Об'єм прямокутного паралелепіпеда дорівнює 640 см³, площа його основи 80 см². Знайди висоту.",8,8,True,8,True,1/10,False,8,True,1/10,False,8,True,8,True
+b46ef0,D-SUB,"Обчисли: 14,96 - 4,9",10.06,9.96,False,10.06,True,10.06,True,10.06,True,10.06,True,10.06,True,10.06,True
+d3ff77,U-MASS,Переведи 56 кг у грами.,56000,56000,True,56000,True,56000,True,56000,True,56000,True,56000,True,56000,True
+723d82,D-MUL10,"Обчисли: 2,521 × 1000",2521,2521,True,2521,True,2521,True,2521,True,2521,True,2521,True,2521,True
+61b1c6,N-ROUND,Округли число 622371 до тисяч.,622000,622000,True,620000,False,622000,True,1000,False,622000,True,620000,False,1000,False
+5c0dc6,MOTION,"Назустріч одне одному одночасно виїхали два автобуси. Швидкість першого 78 км/год, швидкість другого 56 км/год. Вони зустрілися через 6 год. Яка була початкова відстань між ними, у км?",804,456,False,804,True,132,False,804,True,804,True,804,True,804,True
+6c34a5,AVG,"Температура повітря протягом кількох днів: 24 °C, 27 °C, 30 °C, 35 °C. Знайди середню температуру в градусах Цельсія.",29,29,True,29,True,29,True,29,True,29,True,29,True,29,True
+7e7bd5,F-REDUCE,На яке найбільше число можна скоротити дріб 42/60?,6,7,False,7/10,False,10,False,7/10,False,7,False,10,False,7,False
+a509ce,WORD-2,"Першого дня зібрали 94 кг яблук, другого дня зібрали 81 кг. Усі яблука порівну розклали у 7 ящиків. Скільки кілограмів яблук у кожному ящику?",25,13,False,25,True,25,True,25,True,25,True,25,True,25,True
+a5dc58,N-MUL-MULTI,Обчисли: 260 × 96,24960,24960,True,24960,True,24960,True,24960,True,24960,True,24960,True,24960,True
+46af8c,N-ROUND,Округли число 22435 до тисяч.,22000,22000,True,22000,True,22000,True,1000,False,22000,True,22000,True,1000,False
+b2ef16,U-LEN,Запиши в сантиметрах: 16 м 5 см.,1605,165,False,1605,True,1605,True,1605,True,1605,True,1605,True,1605,True
+a23b7a,WORD-1,"Заплатили 290 грн за 10 зошитів, усі зошити однакові. Скільки гривень коштує один зошит?",29,29,True,29,True,29,True,29,True,29,True,29,True,29,True
+2f8e45,EQ-MUL,Розв'яжи рівняння: x × 12 = 324,27,27,True,27,True,27,True,27,True,27,True,27,True,27,True
+1b37ca,N-SUB-MULTI,Обчисли: 850 - 244,606,606,True,606,True,284,False,606,True,606,True,606,True,606,True
+74bf58,N-SUB-MULTI,Обчисли: 496 - 147,349,349,True,349,True,349,True,349,True,349,True,349,True,349,True
+4d52f4,MOTION,"Назустріч одне одному одночасно виїхали два велосипедисти. Швидкість першого 13 км/год, швидкість другого 19 км/год. Вони зустрілися через 8 год. Яка була початкова відстань між ними, у км?",256,114,False,256,True,256,True,256,True,256,True,256,True,256,True
+4c2249,N-DIVTEST,"Скільки з чисел 372, 215, 894, 513, 244, 983, 318, 257 діляться на 2?",4,4,True,4,True,4,True,4,True,1/2,False,4,True,4,True
+8e09d8,EQ-ADD-SUB,Розв'яжи рівняння: 21 + x = 466,445,445,True,445,True,445,True,445,True,445,True,445,True,445,True
+2f9e09,D-ADD,"Обчисли: 7,5 + 8,6",16.1,16.1,True,16.1,True,16.1,True,16.1,True,16.1,True,16.1,True,16.1,True
+fad0eb,D-SUB,"Обчисли: 21,98 - 3,2",18.78,18.78,True,18.78,True,3.2,False,18.78,True,-1.2857142857,False,18.78,True,18.78,True
+40b217,AVG,"Протягом кількох днів вимірювали довжину тіні дерева: 20 см, 23 см, 16 см, 17 см, 29 см. Знайди середню довжину тіні в сантиметрах.",21,21,True,21,True,21,True,21,True,21,True,21,True,21,True
+31cd1f,EQ-ADD-SUB,Розв'яжи рівняння: 79 + x = 148,69,69,True,69,True,69,True,69,True,69,True,69,True,69,True
+e2f01c,F-MIXED,Запиши неправильний дріб 79/9 мішаним числом. Яка в нього дробова частина?,7/9,8/9,False,79/9,False,7/9,True,79/9,False,1,False,7/9,True,8,False
+8ff59c,N-ROUND,Округли число 599659 до сотень.,599700,600000,False,600000,False,600000,False,100,False,1000,False,600000,False,100,False
+0dbb88,D-SUB,"Обчисли: 12,53 - 7,7",4.83,4.83,True,4.83,True,43.3,False,4.83,True,2,False,4.83,True,4.83,True
+506210,AVG,"Знайди середнє арифметичне чисел 40, 42 і 47.",43,43,True,43,True,43,True,43,True,43,True,43,True,43,True
+aebf78,U-MASS,Запиши в кілограмах: 3 т 479 кг.,3479,3479,True,3479,True,3479,True,482,False,3479,True,3479,True,3479,True
+e858e7,AVG,"У кількох відрах було води: 12 л, 16 л, 10 л, 6 л. Скільки літрів води в середньому було в одному відрі?",11,11,True,11,True,11,True,11,True,11,True,11,True,11,True
+48d459,AVG,"Знайди середнє арифметичне чисел 45, 48, 43 і 32.",42,41,False,42,True,42,True,42,True,42,True,42,True,42,True
+338cf0,WORD-2,"У їдальні є 4 столи. Біля кожного столу є 7 стільців, а ще є 8 стільців окремо біля стіни. Скільки всього стільців у їдальні?",36,49,False,36,True,36,True,36,True,36,True,36,True,36,True
+498893,N-ADD-MULTI,Обчисли: 464 + 299,763,763,True,763,True,763,True,763,True,763,True,763,True,763,True
+02d631,U-TIME,Переведи 10 год у хвилини.,600,600,True,600,True,600,True,600,True,600,True,600,True,600,True
+845074,D-ADD,"Обчисли: 8,9 + 2,1",11,11,True,11,True,11,True,11,True,11,True,11,True,11,True
+81b477,AVG,"Протягом кількох днів вимірювали довжину тіні дерева: 45 см, 50 см, 43 см, 48 см, 34 см. Знайди середню довжину тіні в сантиметрах.",44,44,True,44,True,44,True,44,True,44,True,44,True,44,True
+273210,D-SUB,"Обчисли: 11,23 - 6,4",4.83,4.83,True,4.83,True,5.19,False,4.83,True,0.5,False,4.83,True,4.83,True
+395869,G-VOL,"Акваріум має форму прямокутного паралелепіпеда з довжиною 10 дм, шириною 8 дм і висотою 6 дм. Знайди його об'єм.",480,480,True,480,True,480,True,480,True,480,True,480,True,480,True
+a0aaaa,U-MASS,Переведи 5500 кг у центнери.,55,5,False,55,True,55,True,55,True,55,True,55,True,55,True
+5ff31b,U-MASS,Запиши в центнерах: 16 т 3 ц.,163,163,True,1603,False,1603,False,1603,False,1600,False,1603,False,16,False
+043f9f,N-MUL-MULTI,Обчисли: 93 × 56,5208,5208,True,4548,False,9,False,5208,True,5208,True,5208,True,5208,True
+bf04b7,WORD-2,"У магазин привезли 4 ящики, у кожному ящику є 25 яблук. За день продали 3 яблука. Скільки яблук залишилося?",97,297,False,97,True,97,True,97,True,97,True,97,True,97,True
+4f54cf,D-MUL10,"Обчисли: 0,076 × 100",7.6,7.6,True,7.6,True,7.6,True,7.6,True,0.76,False,7.6,True,7.6,True
+836fe7,N-ORDER,Обчисли: 48 + 12 × 8,144,144,True,144,True,144,True,144,True,144,True,144,True,144,True
+0eabf9,N-SUB-MULTI,Обчисли: 304 - 207,97,97,True,97,True,170,False,97,True,97,True,97,True,97,True
+c5c428,U-TIME,Запиши в хвилинах: 13 год 9 хв.,789,819,False,789,True,789,True,789,True,789,True,789,True,789,True
+015045,D-ADD,"Обчисли: 8,3 + 2,8",11.1,11.1,True,11.1,True,11.1,True,11.1,True,11.1,True,11.1,True,11.1,True
+75595a,G-PERIM,Периметр квадрата дорівнює 168 м. Знайди довжину сторони.,42,42,True,42,True,42,True,168,False,42,True,42,True,168,False
+ff5c37,N-DIVTEST,"Скільки з чисел 478, 608, 845, 274, 962, 338, 775, 925 діляться на 5?",3,4,False,3,True,3,True,3,True,0,False,3,True,3,True
+57c7f4,F-REDUCE,Скороти дріб 150/165 повністю. Який чисельник має скорочений дріб?,10,10,True,10,True,10,True,10/11,False,10/11,False,10,True,10,True
+5fc816,N-SUB-MULTI,Обчисли: 655 - 249,406,406,True,406,True,406,True,406,True,406,True,406,True,406,True
+3f592f,P-PCT,Знайди 75% від числа 192.,144,144,True,144,True,144,True,14400,False,144,True,144,True,14400,False
+b464c5,N-ADD-MULTI,Обчисли: 139 + 483,622,622,True,622,True,5112,False,622,True,622,True,622,True,622,True
+cb07fc,MOTION,"Назустріч одне одному одночасно вирушили два потяги. Швидкість першого 76 км/год, швидкість другого 110 км/год. Вони зустрілися через 6 год. Яка була початкова відстань між ними, у км?",1116,448,False,1116,True,1116,True,1116,True,1116,True,1116,True,1116,True
+97e625,EQ-MUL,Розв'яжи рівняння: 7 × x = 203,29,29,True,292857/10000,False,29,True,29,True,29,True,1457/50,False,29,True
+61d188,WORD-1,"Першою дорогою до школи йти 692 хв, а другою дорогою йти 282 хв. На скільки хвилин перша дорога довша?",410,410,True,410,True,410,True,410,True,410,True,410,True,410,True
+802ed0,P-PCT,"Туристи пройшли 25% маршруту, і це 130 км. Яка довжина всього маршруту в кілометрах?",520,520,True,520,True,52000,False,26/5,False,520,True,520,True,26/5,False
+11cb4e,D-ADD,"Обчисли: 9,8 + 6,5",16.3,16.3,True,16.3,True,16.3,True,16.3,True,2.325,False,16.3,True,16.3,True
+abae35,WORD-1,У залі порівну розставили 264 стільці у 11 рядів. Скільки стільців у кожному ряду?,24,24,True,24,True,24,True,24,True,24,True,24,True,24,True
+637c11,N-DIV-MULTI,Обчисли: 604 : 2,302,302,True,302,True,302,True,302,True,302,True,302,True,302,True
+47694d,D-MUL10,"Обчисли: 988,3 × 1000",988300,988300,True,988300,True,988300,True,988300,True,988300,True,988300,True,988300,True
+cce719,N-ROUND,Округли число 500996 до сотень.,501000,501000,True,501000,True,500000,False,100,False,100,False,501000,True,100,False
+212751,EQ-MUL,Розв'яжи рівняння: 9 × x = 207,23,23,True,23,True,23,True,23,True,23,True,23,True,23,True
+2dd9de,G-VOL,Знайди об'єм куба з ребром 4 м.,64,64,True,64,True,64,True,64,True,64,True,64,True,64,True
+e1dfff,N-DIV-MULTI,Обчисли: 5624 : 8,703,703,True,703,True,703,True,703,True,703,True,703,True,703,True
+e32159,EQ-ADD-SUB,Розв'яжи рівняння: x - 66 = 248,314,314,True,314,True,314,True,314,True,314,True,314,True,314,True
+ded258,D-SUB,"Обчисли: 9,55 - 5,9",3.65,3.6,False,3.65,True,5.5,False,3.65,True,2,False,3.65,True,3.65,True
+05458f,N-GCD,Знайди найбільший спільний дільник чисел 30 і 54.,6,6,True,6,True,54,False,6,True,6,True,54,False,6,True
+cd926f,F-REDUCE,Скороти дріб 45/120 повністю. Який знаменник має скорочений дріб?,8,5,False,5,False,8,True,3/8,False,3/8,False,8,True,8,True
+c6653c,F-MIXED,Виділи цілу частину неправильного дробу 52/9.,5,5,True,5,True,5,True,5,True,5,True,5,True,5,True
+f69e75,N-POWER,Обчисли: 3⁵ - 9,234,214,False,234,True,234,True,234,True,234,True,234,True,234,True
+1878c0,N-ORDER,Обчисли: 61 + 11 × 7,138,100,False,138,True,138,True,138,True,138,True,138,True,138,True
+4b5c1a,N-ADD-MULTI,Обчисли: 339 + 612,951,951,True,951,True,9411,False,951,True,951,True,951,True,951,True
+202cb1,N-MUL-MULTI,Обчисли: 75 × 23,1725,1725,True,1725,True,1725,True,1725,True,1725,True,1725,True,1725,True
+a981dd,N-DIVREM,Знайди остачу від ділення 183 на 11.,7,5,False,7,True,7,True,7,True,7,True,7,True,7,True
+e38161,WORD-2,"Довжина стрічки 898 см. Спершу відрізали 197 см, а потім ще 231 см. Скільки сантиметрів стрічки лишилося?",470,470,True,470,True,470,True,470,True,470,True,470,True,470,True
+19cada,N-MUL-MULTI,Обчисли: 88 × 72,6336,6336,True,6336,True,6336,True,6336,True,6336,True,6336,True,6336,True
+5ec8df,EQ-MUL,Розв'яжи рівняння: x : 12 = 27,324,324,True,324,True,324,True,9/4,False,324,True,324,True,324,True
+63989a,N-SUB-MULTI,Обчисли: 942 - 729,213,213,True,213,True,15,False,213,True,213,True,213,True,213,True
+88615e,MOTION,Туристична група йде зі сталою швидкістю 3 км/год. Весь шлях становить 12 км. Скільки годин триває рух?,4,4,True,4,True,4,True,4,True,4,True,4,True,4,True
+b5fc68,D-ADD,"Обчисли: 2,8 + 9,5",12.3,12.3,True,12.3,True,12.3,True,12.3,True,2.05,False,12.3,True,12.3,True
+19ba38,AVG,"Температура повітря протягом кількох днів: 25 °C, 29 °C, 18 °C. Знайди середню температуру в градусах Цельсія.",24,23,False,24,True,24,True,24,True,24,True,24,True,24,True
+731258,AVG,"Знайди середнє арифметичне чисел 48, 47, 56 і 53.",51,51,True,51,True,51,True,51,True,51,True,51,True,51,True
+c6b667,U-LEN,Переведи 50 м у міліметри.,50000,50000,True,50000,True,50000,True,50000,True,50000,True,50000,True,50000,True
+c6c8cf,WORD-2,"Довжина стрічки 208 см. Спершу відрізали 118 см, а потім ще 61 см. Скільки сантиметрів стрічки лишилося?",29,29,True,29,True,29,True,29,True,29,True,29,True,29,True
+f87437,EQ-MUL,Розв'яжи рівняння: 63 : x = 9,7,7,True,7,True,7,True,7,True,7,True,7,True,7,True
+a4e03f,N-MUL-MULTI,Обчисли: 169 × 49,8281,8011,False,8281,True,8111,False,8281,True,8281,True,8281,True,8281,True
+1eef61,N-ORDER,Обчисли: 110 - 18 × 3,56,62,False,56,True,56,True,56,True,56,True,56,True,56,True
+320be3,D-ADD,"Обчисли: 2,8 + 9,3",12.1,12.1,True,12.1,True,12.1,True,12.1,True,3.25,False,12.1,True,12.1,True
+1a6688,N-LCM,Знайди найменше спільне кратне чисел 40 і 32.,160,160,True,128,False,160,True,32,False,1280,False,160,True,32,False
+f0248f,N-POWER,Обчисли: 4² - 6,10,6,False,10,True,10,True,10,True,10,True,10,True,10,True
+5b9a38,N-GCD,Знайди найбільший спільний дільник чисел 70 і 30.,10,10,True,10,True,10,True,30,False,30,False,10,True,30,False
+e58af8,N-ROUND,Округли число 99432 до тисяч.,99000,100000,False,10000,False,99000,True,1000,False,99000,True,10000,False,1000,False
+9604bf,D-SUB,"Обчисли: 15,16 - 7,5",7.66,7.66,True,7.66,True,7.66,True,7.66,True,7.66,True,7.66,True,7.66,True
+9297d6,N-MUL-MULTI,Обчисли: 411 × 56,23016,22956,False,33305,False,23016,True,23016,True,23016,True,22960,False,23016,True
+ac6856,D-MUL10,"Обчисли: 604,7 : 10",60.47,60.47,True,60.47,True,60.47,True,60.47,True,60.47,True,60.47,True,60.47,True
+ffb95f,G-VOL,"Акваріум має форму прямокутного паралелепіпеда з довжиною 6 дм, шириною 9 дм і висотою 12 дм. Знайди його об'єм.",648,648,True,648,True,648,True,648,True,648,True,648,True,648,True
+914fe8,N-ORDER,Обчисли: 15 + 9 × 8,87,133,False,87,True,87,True,87,True,87,True,87,True,87,True
+bea757,EQ-MUL,Розв'яжи рівняння: 180 : x = 6,30,30,True,30,True,30,True,30,True,30,True,30,True,30,True
+3a4a7d,U-TIME,Запиши в секундах: 17 хв 37 с.,1057,1037,False,1057,True,1057,True,1057,True,1057,True,1057,True,1057,True
+8df5db,F-REDUCE,Скороти дріб 30/72 повністю. Який чисельник має скорочений дріб?,5,5,True,5,True,5,True,5/12,False,5,True,5,True,5,True
+76542d,D-MUL10,Обчисли: 207 : 10,207/10,207/10,True,207/10,True,207/10,True,207/10,True,207/10,True,207/10,True,207/10,True
+a0bda4,F-REDUCE,Скороти дріб 140/200 повністю. Який чисельник має скорочений дріб?,7,7,True,7,True,7,True,7,True,7/10,False,7,True,7,True
+484e90,F-MIXED,Запиши неправильний дріб 32/3 мішаним числом. Яка в нього дробова частина?,2/3,32/3,False,2/3,True,2/3,True,2/3,True,2/3,True,2/3,True,10,False
+35c49c,U-LEN,Переведи 25 см у міліметри.,250,250,True,250,True,250,True,250,True,250,True,250,True,250,True
+f655f7,U-LEN,Переведи 36 дм у сантиметри.,360,360,True,360,True,360,True,360,True,360,True,360,True,360,True
+02f0ee,N-ADD-MULTI,Обчисли: 806 + 827,1633,1633,True,1615,False,7,False,1633,True,1633,True,1693,False,1633,True
+e0ce74,U-LEN,Переведи 25 дм у сантиметри.,250,250,True,250,True,250,True,250,True,250,True,250,True,250,True
+2c19d5,U-LEN,Переведи 2 дм у сантиметри.,20,20,True,20,True,20,True,20,True,20,True,20,True,20,True
+1c3e16,N-GCD,Знайди найбільший спільний дільник чисел 48 і 112.,16,8,False,8,False,56,False,112,False,16,True,8,False,112,False
+02ebb8,N-MUL-MULTI,Обчисли: 19 × 99,1881,1881,True,1881,True,1881,True,1881,True,1881,True,1881,True,1881,True
+1cf65d,N-DIVREM,Знайди неповну частку від ділення 36 на 5.,7,7,True,0,False,7,True,7,True,7,True,7,True,7,True
+0ec0e2,N-SUB-MULTI,Обчисли: 641 - 638,3,3,True,3,True,3,True,3,True,3,True,3,True,3,True
+146b10,F-REDUCE,Скороти дріб 12/42 повністю. Який знаменник має скорочений дріб?,7,7,True,7,True,7,True,2/7,False,2/7,False,7,True,7,True
+301d28,G-AREA,Площа квадрата дорівнює 529 см². Знайди довжину сторони.,23,23,True,23,True,23,True,1058,False,529,False,23,True,23,True
+71074e,MOTION,Електричка рухається рівномірно й долає 252 км за 4 год. Знайди швидкість руху в км/год.,63,63,True,63,True,63,True,63,True,63,True,63,True,63,True
+80ab2e,N-DIVREM,Знайди неповну частку від ділення 83 на 3.,27,27,True,27,True,27,True,27,True,27,True,27,True,27,True
+1d244a,WORD-2,"Довжина стрічки 625 см. Спершу відрізали 89 см, а потім ще 209 см. Скільки сантиметрів стрічки лишилося?",327,417,False,327,True,327,True,327,True,327,True,327,True,327,True
+c32fb1,WORD-2,"У залі є 12 рядів, у кожному ряду є 16 стільців. Вільними залишилося 64 стільці. Скільки стільців зайнято?",128,192,False,128,True,128,True,128,True,128,True,128,True,128,True
+efa4f9,N-SUB-MULTI,Обчисли: 740 - 495,245,245,True,245,True,485,False,245,True,245,True,245,True,245,True
+f59d39,N-ROUND,Округли число 118 до десятків.,120,120,True,120,True,120,True,10,False,120,True,120,True,10,False
+24921c,F-REDUCE,Скороти дріб 4/16 повністю. Який знаменник має скорочений дріб?,4,2,False,4,True,4,True,1/4,False,1/4,False,4,True,4,True
+10481d,N-DIV-MULTI,Обчисли: 25527 : 3,8509,8509,True,8509,True,8509,True,8509,True,8509,True,8509,True,8509,True
+158a59,WORD-2,"Купили 12 пакетів. У кожному пакеті є 4 яблука, а ще окремо є 20 яблук. Скільки всього яблук?",68,64,False,68,True,68,True,68,True,68,True,68,True,68,True
+dc6438,F-REDUCE,На яке найбільше число можна скоротити дріб 12/48?,12,1/4,False,4,False,1/4,False,1/4,False,1/4,False,4,False,1,False
+0452cb,U-LEN,Запиши в сантиметрах: 12 м 34 см.,1234,154,False,1234,True,1234,True,1234,True,100,False,1234,True,1234,True
+1447cc,EQ-ADD-SUB,Розв'яжи рівняння: 76 + x = 369,293,303,False,293,True,293,True,293,True,293,True,293,True,293,True
+7c57ae,N-GCD,Знайди найбільший спільний дільник чисел 70 і 56.,14,14,True,14,True,56,False,56,False,56,False,56,False,56,False
+458a92,U-TIME,Запиши в хвилинах: 11 год 8 хв.,668,68,False,668,True,668,True,668,True,668,True,668,True,668,True
+7ec9cb,N-DIVREM,Знайди неповну частку від ділення 34 на 3.,11,11,True,1,False,11,True,11,True,11,True,11,True,11,True
+5bd247,N-DIV-MULTI,Обчисли: 616 : 2,308,308,True,308,True,308,True,308,True,308,True,308,True,308,True
+52cdc0,U-MASS,Запиши в кілограмах: 13 т 700 кг.,13700,14700,False,13700,True,13700,True,713,False,13700,True,13700,True,13700,True
+5366ec,N-SUB-MULTI,Обчисли: 600 - 281,319,319,True,319,True,319,True,319,True,319,True,319,True,319,True
+790edb,N-DIVTEST,"Скільки з чисел 707, 612, 817, 268, 334, 427, 106, 324 діляться на 3?",2,4,False,324,False,2,True,2,True,2,True,3,False,2,True
+9b3be0,N-GCD,Знайди найбільший спільний дільник чисел 112 і 42.,14,14,True,56,False,14,True,42,False,14,True,56,False,42,False
+ecbf31,N-DIVREM,Знайди остачу від ділення 92 на 3.,2,1,False,2,True,2,True,2,True,2,True,2,True,2,True
+7b0dc7,N-ORDER,Обчисли: 54 - 8 × 3,30,30,True,30,True,30,True,30,True,30,True,30,True,30,True
+b5ab3e,N-LCM,Знайди найменше спільне кратне чисел 6 і 16.,48,48,True,48,True,16,False,2,False,2,False,16,False,2,False
+70706a,U-LEN,Переведи 4300 см у метри.,43,43,True,43,True,43,True,43,True,43,True,43,True,43,True
+83f713,N-ROUND,Округли число 774802 до сотень.,774800,774800,True,774800,True,774800,True,100,False,100,False,774800,True,100,False
+4a939d,N-DIVREM,Знайди неповну частку від ділення 193 на 8.,24,24,True,24,True,24,True,24,True,24,True,24,True,24,True
+5e933f,N-ORDER,Обчисли: 100 - 14 × 7,2,38,False,2,True,2,True,2,True,2,True,2,True,2,True
+e87c72,P-PCT,Знайди 5% від числа 780.,39,39,True,39,True,39,True,39,True,39,True,39,True,39,True
+6e35de,N-DIVTEST,"Скільки з чисел 193, 380, 784, 805, 261, 778, 470, 319 діляться на 10?",2,4,False,2,True,2,True,0,False,2,True,2,True,2,True
+571635,N-POWER,Обчисли: 18²,324,324,True,324,True,324,True,324,True,324,True,324,True,324,True
+4ba535,N-DIVREM,Знайди остачу від ділення 54 на 4.,2,0,False,0,False,2,True,2,True,2,True,2,True,2,True
+89be9c,N-ADD-MULTI,Обчисли: 886 + 815,1701,1601,False,1721,False,1701,True,1701,True,1701,True,1691,False,1701,True
+c1e61f,U-MASS,Переведи 17 т у кілограми.,17000,17000,True,17000,True,17000,True,17000,True,17000,True,17000,True,17000,True
+93a83c,AVG,"Протягом кількох днів вимірювали довжину тіні дерева: 23 см, 14 см, 20 см. Знайди середню довжину тіні в сантиметрах.",19,19,True,19,True,19,True,19,True,19,True,19,True,19,True
+8dfe3a,N-ROUND,Округли число 37669 до тисяч.,38000,38000,True,38000,True,37000,False,1000,False,37000,False,38000,True,1000,False
+6f797e,N-DIVTEST,"Скільки з чисел 428, 145, 855, 464, 367, 745, 520, 997 діляться на 5?",4,4,True,4,True,4,True,0,False,0,False,4,True,4,True
+ad2996,N-LCM,Знайди найменше спільне кратне чисел 8 і 36.,72,72,True,72,True,36,False,36,False,2,False,72,True,36,False
+1b3aaf,N-ORDER,Обчисли: 49 + 14 × 5,119,129,False,119,True,119,True,119,True,119,True,119,True,119,True
+2edc49,D-ADD,"Обчисли: 3,5 + 1,9",5.4,5.4,True,5.4,True,5.4,True,5.4,True,5.4,True,5.4,True,5.4,True
+b3eff5,P-PCT,Ціна товару 795 грн. Знижка становить 20% від ціни. Скільки гривень становить знижка?,159,159,True,159,True,159,True,159,True,15900,False,159,True,159,True
+5d64fb,WORD-1,Один квиток коштує 12 грн. Скільки гривень треба заплатити за 4 квитки?,48,48,True,48,True,48,True,48,True,48,True,48,True,48,True
+1bd785,WORD-2,"У бібліотеці є 5 полиць, на кожній полиці є 22 книжки. Із них 22 книжки зараз у читачів. Скільки книжок лишилося на полицях?",88,88,True,88,True,88,True,88,True,88,True,88,True,88,True
+f85e9b,N-MUL-MULTI,Обчисли: 468 × 64,29952,29568,False,30436,False,29952,True,29952,True,29952,True,29440,False,29952,True
+50e98d,N-SUB-MULTI,Обчисли: 254 - 147,107,107,True,107,True,107,True,107,True,107,True,107,True,107,True
+a41f7a,D-SUB,"Обчисли: 23,15 - 16,6",6.55,6.5,False,6.55,True,0.55,False,6.55,True,10,False,6.55,True,6.55,True
+af2c91,WORD-1,У кожній коробці є 31 олівець. Усього є 8 коробок. Скільки олівців у всіх коробках разом?,248,248,True,248,True,248,True,248,True,248,True,248,True,248,True
+6a24b2,N-ORDER,Обчисли: 126 - 12 × 7,42,60,False,42,True,42,True,42,True,42,True,42,True,42,True
+d371a2,N-ROUND,Округли число 737 до сотень.,700,700,True,700,True,700,True,100,False,737,False,700,True,100,False
+baea42,U-TIME,Переведи 39 хв у секунди.,2340,2340,True,2340,True,2340,True,2340,True,2340,True,2340,True,2340,True
+ea01b4,WORD-1,"З однієї яблуні в саду зібрали 124 яблука, а з іншої зібрали 319 яблук. Скільки яблук зібрали з двох яблунь?",443,443,True,443,True,443,True,443,True,443,True,443,True,443,True
+60581c,N-ADD-MULTI,Обчисли: 558 + 495,1053,1053,True,1053,True,1053,True,1053,True,1053,True,1053,True,1053,True
+edf178,U-MASS,Запиши в грамах: 3 кг 442 г.,3442,3442,True,3442,True,3442,True,445,False,3442,True,3442,True,3442,True
+cabe9d,U-TIME,Переведи 6 хв у секунди.,360,360,True,360,True,360,True,360,True,360,True,360,True,360,True
+d884d5,N-DIVTEST,"Скільки з чисел 753, 942, 665, 182, 431, 669, 196, 332 діляться на 5?",1,4,False,1,True,1,True,1,True,1/8,False,1,True,1,True
+f54cd1,N-ROUND,Округли число 27457 до тисяч.,27000,27000,True,27000,True,27000,True,1000,False,27000,True,27000,True,1000,False
+16a3d8,MOTION,Електричка рухається рівномірно й долає 104 км за 2 год. Знайди швидкість руху в км/год.,52,52,True,52,True,52,True,52,True,52,True,52,True,52,True
+c73c8f,N-POWER,Обчисли: 4²,16,16,True,16,True,16,True,16,True,16,True,16,True,16,True
+45e8f7,D-SUB,"Обчисли: 17,12 - 1,4",15.72,15.72,True,15.72,True,0.4,False,15.72,True,2,False,15.72,True,15.72,True
+ccd2fa,N-DIVTEST,"Скільки з чисел 290, 581, 336, 875, 429, 956, 743, 781 діляться на 2?",3,4,False,3,True,3,True,3,True,3,True,3,True,3,True
+e6b3e0,F-REDUCE,Скороти дріб 8/24 повністю. Який чисельник має скорочений дріб?,1,1,True,1,True,1,True,1,True,1/3,False,1,True,1,True
+0b8366,D-MUL10,"Обчисли: 1,012 : 1000",0.001012,0.001012,True,0.001012,True,0.001012,True,0.001012,True,0.001012,True,0.001012,True,0.001012,True
+579dec,EQ-ADD-SUB,Розв'яжи рівняння: x - 64 = 308,372,372,True,372,True,372,True,244,False,372,True,372,True,372,True
+d43cc5,N-MUL-MULTI,Обчисли: 63 × 35,2205,2145,False,2205,True,2205,True,2205,True,2205,True,2205,True,2205,True
+b5828d,N-LCM,Знайди найменше спільне кратне чисел 40 і 64.,320,320,True,320,True,64,False,64,False,2560,False,320,True,64,False
+dd6131,N-LCM,Знайди найменше спільне кратне чисел 64 і 24.,192,192,True,192,True,192,True,2,False,1536,False,192,True,2,False
+236204,G-VOL,"Ящик має форму прямокутного паралелепіпеда з довжиною 12 дм, шириною 2 дм і висотою 4 дм. Знайди його об'єм.",96,96,True,96,True,96,True,96,True,96,True,96,True,96,True
+4bcb0e,U-TIME,Запиши в хвилинах: 17 год 46 хв.,1066,106,False,1066,True,1066,True,21/20,False,1066,True,1066,True,1066,True
+faa13e,N-DIV-MULTI,Обчисли: 27921 : 3,9307,9307,True,90701/10,False,9307,True,9307,True,9307,True,9307,True,9307,True
+db813e,N-SUB-MULTI,Обчисли: 332 - 105,227,227,True,197,False,305,False,227,True,227,True,227,True,227,True
+ed1d9d,N-ADD-MULTI,Обчисли: 797 + 755,1552,1552,True,1552,True,1552,True,1552,True,1552,True,1552,True,1552,True
+6aad3d,U-LEN,Переведи 2 м у сантиметри.,200,200,True,200,True,200,True,200,True,200,True,200,True,200,True
+6933df,G-AREA,Площа квадратної ділянки дорівнює 9 м². Знайди довжину сторони.,3,3,True,3,True,3,True,3,True,9/10000,False,3,True,3,True
+c4d433,EQ-MUL,Розв'яжи рівняння: x : 10 = 20,200,200,True,200,True,200,True,2,False,2,False,200,True,200,True
+706478,U-LEN,Переведи 290 мм у сантиметри.,29,29/10,False,29,True,29,True,29,True,29,True,29,True,29,True
+bcc1a9,N-MUL-MULTI,Обчисли: 96 × 52,4992,5008,False,4992,True,5092,False,4992,True,4992,True,4992,True,4992,True
+538689,F-MIXED,Виділи цілу частину неправильного дробу 145/12.,12,12,True,12,True,12,True,12,True,12,True,12,True,12,True
+0a1dc8,EQ-ADD-SUB,Розв'яжи рівняння: x - 335 = 386,721,721,True,721,True,721,True,-51,False,721,True,721,True,721,True
+f2ca86,EQ-MUL,Розв'яжи рівняння: x × 14 = 434,31,31,True,31,True,31,True,31,True,31,True,31,True,31,True
+fa0d5d,D-MUL10,Обчисли: 103 : 100,103/100,103/100,True,103/100,True,103/100,True,103/100,True,103/100,True,103/100,True,103/100,True
+65678a,P-PCT,Ціна товару 350 грн. Знижка становить 20% від ціни. Скільки гривень становить знижка?,70,70,True,70,True,70,True,70,True,280,False,70,True,70,True
+32ec90,EQ-ADD-SUB,Розв'яжи рівняння: x + 128 = 162,34,34,True,34,True,34,True,290,False,34,True,34,True,34,True
+85bed1,N-ORDER,Обчисли: 147 - 18 × 7,21,63,False,21,True,21,True,21,True,21,True,21,True,21,True
+e2cbbb,N-ADD-MULTI,Обчисли: 739 + 656,1395,1395,True,1395,True,1395,True,1395,True,1395,True,1395,True,1395,True
+1e64d8,U-LEN,Запиши в сантиметрах: 4 дм 4 см.,44,44,True,44,True,44,True,80,False,44,True,44,True,404,False
+375235,MOTION,Туристична група йде зі сталою швидкістю 3 км/год. Яку відстань подолано за 7 год? Відповідь дай у км.,21,21,True,21,True,21,True,21,True,21,True,21,True,21,True
+7d7f7f,MOTION,Катер пливе рівномірно й долає 90 км за 3 год. Знайди швидкість руху в км/год.,30,30,True,30,True,30,True,30,True,30,True,30,True,30,True

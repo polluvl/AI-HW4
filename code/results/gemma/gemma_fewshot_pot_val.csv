@@ -1,0 +1,2779 @@
+id,skill,statement,answer,raw,no_answer,pred,ok
+3982db,D-SUB,"Обчисли: 11,36 - 9,2",2.16,"```python
+from fractions import Fraction
+
+a = Fraction('11.36')
+b = Fraction('9.2')
+answer = a - b
+
+print(answer)
+```",False,2.16,True
+581dc2,U-TIME,Запиши в секундах: 11 хв 13 с.,673,"```python
+from fractions import Fraction
+
+minutes = Fraction(11, 1)
+seconds = Fraction(13, 1)
+
+total_seconds = minutes * 60 + seconds
+
+print(total_seconds)
+```",False,673,True
+2dfcde,N-DIVREM,Знайди неповну частку від ділення 346 на 12.,28,"```python
+from fractions import Fraction
+
+numerator = 346
+denominator = 12
+answer = Fraction(numerator) // denominator
+
+print(answer)
+```",False,28,True
+b21e45,F-MIXED,Запиши неправильний дріб 47/6 мішаним числом. Яка в нього дробова частина?,5/6,"```python
+from fractions import Fraction
+
+numerator = Fraction(47)
+denominator = Fraction(6)
+
+answer = numerator / denominator
+
+print(answer)
+```",False,47/6,False
+aea3ba,EQ-ADD-SUB,Розв'яжи рівняння: x - 80 = 266,346,"```python
+from fractions import Fraction
+
+x = Fraction(266) + Fraction(80)
+answer = x
+```",False,346,True
+e6f1cf,N-DIV-MULTI,Обчисли: 54416 : 8,6802,"```python
+from fractions import Fraction
+
+a = Fraction(54416)
+b = Fraction(8)
+answer = a / b
+
+print(answer)
+```",False,6802,True
+2f4d87,MOTION,Плавець пливе зі сталою швидкістю 41 м/хв. Яку відстань подолано за 11 хв? Відповідь дай у м.,451,"```python
+speed = Fraction(41)
+time = Fraction(11)
+distance = speed * time
+```",False,11,False
+864889,U-MASS,Запиши в центнерах: 4 т 1 ц.,41,"```python
+from fractions import Fraction
+
+tons = Fraction(4)
+hundredweights = Fraction(1)
+answer = tons * 100 + hundredweights
+```",False,401,False
+a7d833,N-ADD-MULTI,Обчисли: 776 + 716,1492,"```python
+from fractions import Fraction
+
+a = Fraction('776')
+b = Fraction('716')
+answer = a + b
+
+print(answer)
+```",False,1492,True
+b33a09,G-AREA,Площа квадрата дорівнює 144 см². Знайди довжину сторони.,12,"```python
+площа = Fraction(144)
+сторона = плоша**0.5
+print(сторона)
+```",False,1/2,False
+501430,G-VOL,"Об'єм прямокутного паралелепіпеда дорівнює 240 см³, площа його основи 30 см². Знайди висоту.",8,"```python
+from fractions import Fraction
+
+volume = Fraction(240)
+base_area = Fraction(30)
+height = volume / base_area
+
+print(height)
+```",False,8,True
+4c180e,AVG,"У кількох відрах було води: 19 л, 20 л, 12 л, 13 л. Скільки літрів води в середньому було в одному відрі?",16,"```python
+from fractions import Fraction
+
+a = Fraction(19)
+b = Fraction(20)
+c = Fraction(12)
+d = Fraction(13)
+
+total_volume = a + b + c + d
+answer = total_volume / 4
+
+print(answer)
+```",False,16,True
+cf69ce,F-REDUCE,Скороти дріб 4/12 повністю. Який чисельник має скорочений дріб?,1,"```python
+from fractions import Fraction
+
+numerator = 4
+denominator = 12
+
+fraction = Fraction(numerator, denominator)
+
+answer = fraction.numerator
+
+print(answer)
+```",False,1,True
+f20baa,EQ-ADD-SUB,Розв'яжи рівняння: x - 275 = 272,547,"```python
+from fractions import Fraction
+
+x = Fraction(272) + Fraction(275)
+answer = x
+```",False,547,True
+ea1468,U-TIME,Запиши в хвилинах: 12 год 24 хв.,744,"```python
+from fractions import Fraction
+
+hours = Fraction(12, 1)
+minutes = Fraction(24, 1)
+
+total_minutes = hours * 60 + minutes
+
+print(total_minutes)
+```",False,744,True
+160098,P-PCT,Довжина маршруту 170 км. Туристи вже пройшли 40% маршруту. Скільки кілометрів вони пройшли?,68,"```python
+from fractions import Fraction
+
+total_distance = Fraction(170)
+passed_percentage = Fraction(40, 100)
+answer = total_distance * passed_percentage
+
+print(answer)
+```",False,68,True
+193a1d,N-GCD,Знайди найбільший спільний дільник чисел 18 і 27.,9,"```python
+from fractions import gcd
+
+a = 18
+b = 27
+
+answer = gcd(a, b)
+
+print(answer)
+```",False,27,False
+d3fff0,D-MUL10,"Обчисли: 7,277 : 100",0.07277,"```python
+from fractions import Fraction
+
+a = Fraction('7.277')
+b = Fraction('100')
+answer = a / b
+
+print(answer)
+```",False,0.07277,True
+1d88e6,N-DIVREM,Знайди неповну частку від ділення 114 на 8.,14,"```python
+from fractions import Fraction
+
+numerator = 114
+denominator = 8
+answer = Fraction(numerator) // denominator
+
+print(answer)
+```",False,14,True
+0412b9,EQ-MUL,Розв'яжи рівняння: 20 : x = 5,4,"```python
+from fractions import Fraction
+
+x = Fraction(20) / Fraction(5)
+answer = x
+```",False,4,True
+f7a366,N-ROUND,Округли число 906647 до тисяч.,907000,"```python
+from fractions import Fraction
+
+number = Fraction('906647')
+thousand = Fraction('1000')
+quotient = number // thousand
+remainder = number % thousand
+rounded_number = quotient
+
+print(rounded_number)
+```",False,906,False
+080448,G-VOL,"Об'єм прямокутного паралелепіпеда дорівнює 210 дм³, площа його основи 35 дм². Знайди висоту.",6,"```python
+from fractions import Fraction
+
+volume = Fraction(210)
+base_area = Fraction(35)
+height = volume / base_area
+
+print(height)
+```",False,6,True
+2c718e,G-VOL,"Об'єм прямокутного паралелепіпеда дорівнює 280 м³, площа його основи 70 м². Знайди висоту.",4,"```python
+from fractions import Fraction
+
+volume = Fraction(280)
+base_area = Fraction(70)
+height = volume / base_area
+
+print(height)
+```",False,4,True
+7d0248,N-ORDER,Обчисли: 22 + 3 × 3,31,"```python
+from fractions import Fraction
+
+a = Fraction('22')
+b = Fraction('3')
+c = Fraction('3')
+
+result = b * c + a
+
+answer = result
+```",False,31,True
+b9e511,D-SUB,"Обчисли: 22,31 - 12,4",9.91,"```python
+from fractions import Fraction
+
+a = Fraction('22.31')
+b = Fraction('12.4')
+answer = a - b
+
+print(answer)
+```",False,9.91,True
+330d80,EQ-MUL,Розв'яжи рівняння: 88 : x = 11,8,"```python
+from fractions import Fraction
+
+x = Fraction(88) / Fraction(11)
+answer = x
+```",False,8,True
+bf3fc9,WORD-1,У пачці було 599 аркушів. Для малювання використали 416 аркушів. Скільки аркушів залишилося?,183,"```python
+from fractions import Fraction
+
+total_sheets = Fraction(599)
+used_sheets = Fraction(416)
+remaining_sheets = total_sheets - used_sheets
+answer = remaining_sheets
+```",False,183,True
+549813,N-DIV-MULTI,Обчисли: 1518 : 3,506,"```python
+from fractions import Fraction
+
+a = Fraction(1518)
+b = Fraction(3)
+answer = a / b
+
+print(answer)
+```",False,506,True
+84d9ab,N-DIV-MULTI,Обчисли: 2036 : 4,509,"```python
+from fractions import Fraction
+
+a = Fraction(2036)
+b = Fraction(4)
+answer = a / b
+
+print(answer)
+```",False,509,True
+582ad4,EQ-ADD-SUB,Розв'яжи рівняння: x + 23 = 40,17,"```python
+from fractions import Fraction
+
+x = Fraction(40) - Fraction(23)
+answer = x
+```",False,17,True
+cd7276,MOTION,Велосипедист їде зі сталою швидкістю 18 км/год. Весь шлях становить 36 км. Скільки годин триває рух?,2,"```python
+speed = Fraction(18)
+distance = Fraction(36)
+answer = distance / speed
+```",False,2,True
+e4a698,WORD-1,Для змагань підготували 448 м'ячів. Під час гри використали 339 м'ячів. Скільки м'ячів лишилося?,109,"```python
+from fractions import Fraction
+
+total_balls = Fraction(448)
+used_balls = Fraction(339)
+remaining_balls = total_balls - used_balls
+```",False,339,False
+5b3158,N-LCM,Знайди найменше спільне кратне чисел 36 і 45.,180,"```python
+from fractions import Fraction
+
+num1 = Fraction(36)
+num2 = Fraction(45)
+
+def gcd(a, b):
+    while(b):
+        a, b = b, a % b
+    return a
+
+def lcm(a, b):
+    return (a * b) // gcd(a, b)
+
+answer = lcm(num1, num2)
+```",False,180,True
+b89aa4,D-SUB,"Обчисли: 26,11 - 13,3",12.81,"```python
+from fractions import Fraction
+
+a = Fraction('26.11')
+b = Fraction('13.3')
+answer = a - b
+
+print(answer)
+```",False,12.81,True
+9f8abc,N-POWER,Обчисли: 2³ + 26,34,"```python
+from fractions import Fraction
+
+number1 = Fraction(2)
+number2 = Fraction(26)
+result1 = number1 ** 3
+answer = result1 + number2
+```",False,34,True
+8234ef,N-MUL-MULTI,Обчисли: 59 × 24,1416,"```python
+from fractions import Fraction
+
+a = Fraction(59)
+b = Fraction(24)
+answer = a * b
+
+print(answer)
+```",False,1416,True
+d6986e,EQ-ADD-SUB,Розв'яжи рівняння: 379 + x = 811,432,"```python
+from fractions import Fraction
+
+first_number = Fraction(379)
+second_number = Fraction(811)
+answer = second_number - first_number
+```",False,432,True
+a55020,U-MASS,Переведи 42 кг у грами.,42000,"```python
+kilograms = Fraction(42)
+grams_per_kilogram = 1000
+answer = kilograms * grams_per_kilogram
+```",False,42000,True
+e4e7dc,WORD-1,"На складі було 603 стільці, а потім привезли ще 105 стільців. Скільки стільців стало на складі?",708,"```python
+from fractions import Fraction
+
+chairs_initial = Fraction(603)
+chairs_delivered = Fraction(105)
+total_chairs = chairs_initial + chairs_delivered
+answer = total_chairs
+```",False,708,True
+f4e2ea,D-ADD,"Обчисли: 8,6 + 8,9",17.5,"```python
+from fractions import Fraction
+
+a = Fraction('8.6')
+b = Fraction('8.9')
+answer = a + b
+
+print(answer)
+```",False,17.5,True
+84a94d,WORD-1,"Висота першої вежі 848 м, а висота другої вежі 531 м. На скільки метрів друга вежа нижча?",317,"```python
+from fractions import Fraction
+
+height_tower1 = Fraction(848)
+height_tower2 = Fraction(531)
+difference = height_tower1 - height_tower2
+answer = difference
+```",False,317,True
+7879e9,WORD-2,"Купили 12 пакетів. У кожному пакеті є 3 яблука, а ще окремо є 29 яблук. Скільки всього яблук?",65,"```python
+from fractions import Fraction
+
+packages = 12
+apples_in_package = 3
+extra_apples = 29
+
+total_apples = Fraction(packages * apples_in_package, 1) + Fraction(extra_apples, 1)
+
+answer = total_apples
+```",False,65,True
+94996a,N-DIVTEST,"Скільки з чисел 250, 453, 603, 449, 517, 658, 376, 221 діляться на 3?",2,"```python
+from fractions import Fraction
+
+числа = [Fraction('250'), Fraction('453'), Fraction('603'), Fraction('449'), Fraction('517'), Fraction('658'), Fraction('376'), Fraction('221')]
+діляться_на_3 = 0
+
+for число in числа:
+    if число % 3 == 0:
+        діляться_на_3 += 1
+
+answer = діляться_на_3
+```",False,2,True
+eb461d,U-MASS,Переведи 17000 кг у тонни.,17,"```python
+from fractions import Fraction
+
+kg = Fraction(17000)
+tonnes = kg / 1000
+answer = tonnes
+```",False,17,True
+44c5dd,N-ORDER,Обчисли: 72 - 8 × 5,32,"```python
+from fractions import Fraction
+
+a = Fraction('72')
+b = Fraction('8')
+c = Fraction('5')
+
+result = a - (b * c)
+
+answer = result
+```",False,32,True
+d4e520,N-DIV-MULTI,Обчисли: 1236 : 6,206,"```python
+from fractions import Fraction
+
+a = Fraction(1236)
+b = Fraction(6)
+answer = a / b
+
+print(answer)
+```",False,206,True
+e5eab8,EQ-MUL,Розв'яжи рівняння: 14 × x = 378,27,"```python
+from fractions import Fraction
+
+x = Fraction(378) / Fraction(14)
+answer = x
+```",False,27,True
+b88fb0,WORD-1,У кожному ряду актової зали є 24 стільці. Усього є 3 ряди. Скільки стільців у залі?,72,"```python
+from fractions import Fraction
+
+chairs_per_row = 24
+rows = 3
+total_chairs = chairs_per_row * rows
+```",False,3,False
+a97fee,N-DIV-MULTI,Обчисли: 2709 : 3,903,"```python
+from fractions import Fraction
+
+a = Fraction(2709)
+b = Fraction(3)
+answer = a / b
+
+print(answer)
+```",False,903,True
+7244f7,P-PCT,"Знижка становить 40% від ціни, і це 98 грн. Скільки гривень коштував товар без знижки?",245,"```python
+from fractions import Fraction
+
+discount = Fraction(98, 1)
+discount_percent = Fraction(40, 100)
+answer = discount / (1 - discount_percent / 100)
+
+print(answer)
+```",False,24500/249,False
+fadb89,N-ADD-MULTI,Обчисли: 268 + 392,660,"```python
+from fractions import Fraction
+
+a = Fraction('268')
+b = Fraction('392')
+answer = a + b
+
+print(answer)
+```",False,660,True
+283a75,G-PERIM,Периметр квадрата дорівнює 124 мм. Знайди довжину сторони.,31,"```python
+from fractions import Fraction
+
+perimeter = Fraction(124)
+side = perimeter / 4
+answer = side
+```",False,31,True
+eb436d,F-MIXED,Виділи цілу частину неправильного дробу 149/12.,12,"```python
+from fractions import Fraction
+
+numerator = Fraction(149)
+denominator = Fraction(12)
+
+answer = numerator // denominator
+
+print(answer)
+```",False,12,True
+4dd75f,N-ORDER,Обчисли: 74 + 6 × 3,92,"```python
+from fractions import Fraction
+
+a = Fraction(74)
+b = Fraction(6)
+c = Fraction(3)
+
+answer = a + (b * c)
+```",False,92,True
+3630bd,F-MIXED,Виділи цілу частину неправильного дробу 81/8.,10,"```python
+from fractions import Fraction
+
+numerator = Fraction(81)
+denominator = Fraction(8)
+
+answer = numerator // denominator
+
+print(answer)
+```",False,10,True
+1206be,D-MUL10,Обчисли: 138 : 10,69/5,"```python
+from fractions import Fraction
+
+a = Fraction('138')
+b = Fraction('10')
+answer = a / b
+
+print(answer)
+```",False,69/5,True
+2fec42,N-SUB-MULTI,Обчисли: 943 - 258,685,"```python
+from fractions import Fraction
+
+a = Fraction('943')
+b = Fraction('258')
+answer = a - b
+
+print(answer)
+```",False,685,True
+f0b2a5,N-DIVTEST,"Скільки з чисел 250, 317, 243, 612, 948, 352, 420, 729 діляться на 9?",3,"```python
+from fractions import Fraction
+
+числа = [Fraction('250'), Fraction('317'), Fraction('243'), Fraction('612'), Fraction('948'), Fraction('352'), Fraction('420'), Fraction('729')]
+діляться_на_9 = 0
+
+for число in числа:
+    if число % 9 == 0:
+        діляться_на_9 += 1
+
+answer = діляться_на_9
+```",False,3,True
+8aaaf2,N-DIVREM,Знайди остачу від ділення 65 на 3.,2,"```python
+from fractions import Fraction
+
+numerator = 65
+denominator = 3
+answer = Fraction(numerator) % Fraction(denominator)
+
+print(answer)
+```",False,2,True
+63a362,N-MUL-MULTI,Обчисли: 244 × 42,10248,"```python
+from fractions import Fraction
+
+a = Fraction(244)
+b = Fraction(42)
+answer = a * b
+
+print(answer)
+```",False,10248,True
+28c333,N-POWER,Обчисли: 4⁴ - 15,241,"```python
+from fractions import Fraction
+
+number1 = Fraction(4)
+number2 = Fraction(4)
+number3 = Fraction(15)
+
+result1 = number1 ** number2
+result = result1 - number3
+answer = result
+```",False,241,True
+69fd7f,N-DIVTEST,"Скільки з чисел 725, 157, 777, 355, 890, 684, 422, 781 діляться на 5?",3,"```python
+from fractions import Fraction
+
+числа = [Fraction('725'), Fraction('157'), Fraction('777'), Fraction('355'), Fraction('890'), Fraction('684'), Fraction('422'), Fraction('781')]
+діляться_на_5 = 0
+
+for число in числа:
+    if число % 5 == 0:
+        діляться_на_5 += 1
+
+answer = діляться_на_5
+```",False,3,True
+010e7b,MOTION,Потяг рухається зі сталою швидкістю 93 км/год. Весь шлях становить 279 км. Скільки годин триває рух?,3,"```python
+speed = Fraction(93)
+distance = Fraction(279)
+answer = distance / speed
+```",False,3,True
+c1611e,U-MASS,Переведи 21 т у центнери.,210,"```python
+from fractions import Fraction
+
+tons = Fraction(21)
+centners_per_ton = 100
+answer = Fraction(tons) * centners_per_ton
+```",False,2100,False
+959807,N-LCM,Знайди найменше спільне кратне чисел 15 і 10.,30,"```python
+from fractions import Fraction
+
+num1 = Fraction(15)
+num2 = Fraction(10)
+
+def gcd(a, b):
+    while(b):
+        a, b = b, a % b
+    return a
+
+def lcm(a, b):
+    return (a * b) // gcd(a, b)
+
+answer = lcm(num1, num2)
+```",False,30,True
+dd9a7e,N-DIVTEST,"Скільки з чисел 159, 622, 772, 415, 732, 699, 395, 645 діляться на 2?",3,"```python
+from fractions import Fraction
+
+числа = [Fraction('159'), Fraction('622'), Fraction('772'), Fraction('415'), Fraction('732'), Fraction('699'), Fraction('395'), Fraction('645')]
+answer = 0
+
+for число in числа:
+    if число % 2 == 0:
+        answer += 1
+
+print(answer)
+```",False,3,True
+426438,N-DIVREM,Знайди неповну частку від ділення 121 на 9.,13,"```python
+from fractions import Fraction
+
+numerator = 121
+denominator = 9
+answer = Fraction(numerator) // Fraction(denominator)
+
+print(answer)
+```",False,13,True
+8658a0,EQ-ADD-SUB,Розв'яжи рівняння: x - 264 = 255,519,"```python
+from fractions import Fraction
+
+first_number = Fraction(264)
+second_number = Fraction(255)
+answer = first_number + second_number
+```",False,519,True
+9a6aa6,N-LCM,Знайди найменше спільне кратне чисел 20 і 28.,140,"```python
+from fractions import Fraction
+
+num1 = Fraction(20)
+num2 = Fraction(28)
+
+def gcd(a, b):
+    while(b):
+        a, b = b, a % b
+    return a
+
+def lcm(a, b):
+    return (a * b) // gcd(a, b)
+
+answer = lcm(num1, num2)
+```",False,140,True
+ce2eda,P-PCT,Ціна товару 760 грн. Знижка становить 40% від ціни. Скільки гривень становить знижка?,304,"```python
+from fractions import Fraction
+
+price = Fraction(760)
+discount_percent = Fraction(40, 100)
+discount_amount = price * discount_percent
+
+print(discount_amount)
+```",False,304,True
+858508,WORD-1,Один зошит коштує 52 грн. Скільки гривень треба заплатити за 8 зошитів?,416,"```python
+from fractions import Fraction
+
+price_one_notebook = Fraction(52)
+number_of_notebooks = 8
+total_cost = price_one_notebook * number_of_notebooks
+answer = total_cost
+```",False,416,True
+306daf,P-PCT,"Туристи пройшли 20% маршруту, і це 148 км. Яка довжина всього маршруту в кілометрах?",740,"```python
+from fractions import Fraction
+
+part = Fraction(148, 1)
+percent = Fraction(20, 100)
+answer = part / percent
+
+print(answer)
+```",False,740,True
+a9f530,N-ADD-MULTI,Обчисли: 807 + 757,1564,"```python
+from fractions import Fraction
+
+a = Fraction('807')
+b = Fraction('757')
+answer = a + b
+
+print(answer)
+```",False,1564,True
+d51560,U-TIME,Запиши в хвилинах: 12 год 52 хв.,772,"```python
+from fractions import Fraction
+
+hours = Fraction(12, 1)
+minutes = Fraction(52, 1)
+
+total_minutes = hours * 60 + minutes
+
+print(total_minutes)
+```",False,772,True
+8586ab,F-REDUCE,Скороти дріб 45/54 повністю. Який знаменник має скорочений дріб?,6,"```python
+from fractions import Fraction
+
+numerator = 45
+denominator = 54
+
+fraction = Fraction(numerator, denominator)
+
+answer = fraction.denominator
+
+print(answer)
+```",False,6,True
+650f9d,P-PCT,Знайди 25% від числа 552.,138,"```python
+from fractions import Fraction
+
+number = Fraction(552)
+percent = 25
+answer = number * (Fraction(percent, 100))
+
+print(answer)
+```",False,138,True
+82438d,MOTION,Плавець пливе зі сталою швидкістю 34 м/хв. Весь шлях становить 748 м. Скільки хвилин триває рух?,22,"```python
+speed = Fraction(34)
+distance = Fraction(748)
+answer = distance / speed
+```",False,22,True
+9c6396,D-MUL10,Обчисли: 926 : 1000,463/500,"```python
+from fractions import Fraction
+
+a = Fraction('926')
+b = Fraction('1000')
+answer = a / b
+
+print(answer)
+```",False,463/500,True
+4a2052,N-SUB-MULTI,Обчисли: 801 - 209,592,"```python
+from fractions import Fraction
+
+a = Fraction('801')
+b = Fraction('209')
+answer = a - b
+
+print(answer)
+```",False,592,True
+1f3c42,N-ADD-MULTI,Обчисли: 139 + 524,663,"```python
+from fractions import Fraction
+
+a = Fraction('139')
+b = Fraction('524')
+answer = a + b
+
+print(answer)
+```",False,663,True
+9d6cd5,N-GCD,Знайди найбільший спільний дільник чисел 70 і 80.,10,"```python
+from fractions import gcd
+
+a = 70
+b = 80
+answer = gcd(a, b)
+```",False,80,False
+f0437d,P-PCT,"Знижка становить 25% від ціни, і це 190 грн. Скільки гривень коштував товар без знижки?",760,"```python
+from fractions import Fraction
+
+discount = Fraction(190, 1)
+discount_percent = Fraction(25, 100)
+answer = discount / (1 - discount_percent / 100)
+
+print(answer)
+```",False,4000/21,False
+452383,WORD-2,"Довжина стрічки 563 см. Спершу відрізали 273 см, а потім ще 223 см. Скільки сантиметрів стрічки лишилося?",67,"```python
+from fractions import Fraction
+
+total_length = Fraction(563)
+cut_length_1 = Fraction(273)
+cut_length_2 = Fraction(223)
+
+total_cut = cut_length_1 + cut_length_2
+remaining_length = total_length - total_cut
+
+print(remaining_length)
+```",False,67,True
+6d46c6,D-MUL10,"Обчисли: 6,954 × 10",69.54,"```python
+from fractions import Fraction
+
+a = Fraction('6.954')
+b = Fraction('10')
+answer = a * b
+
+print(answer)
+```",False,69.54,True
+ce1075,D-ADD,"Обчисли: 6,3 + 5,9",12.2,"```python
+from fractions import Fraction
+
+a = Fraction('6.3')
+b = Fraction('5.9')
+answer = a + b
+
+print(answer)
+```",False,12.2,True
+77d74e,D-MUL10,"Обчисли: 5,688 × 10",56.88,"```python
+from fractions import Fraction
+
+a = Fraction('5.688')
+b = Fraction('10')
+answer = a * b
+
+print(answer)
+```",False,56.88,True
+d325ec,N-GCD,Знайди найбільший спільний дільник чисел 60 і 75.,15,"```python
+from fractions import gcd
+
+a = 60
+b = 75
+
+result = gcd(a, b)
+
+print(result)
+```",False,75,False
+bd0b9c,N-GCD,Знайди найбільший спільний дільник чисел 60 і 72.,12,"```python
+from fractions import gcd
+
+a = gcd(60, 72)
+```",False,72,False
+30092c,P-PCT,Знайди 75% від числа 744.,558,"```python
+from fractions import Fraction
+
+number = Fraction(744)
+percent = 75
+answer = number * (Fraction(percent, 100))
+
+print(answer)
+```",False,558,True
+b870e4,D-ADD,"Обчисли: 9,4 + 8,6",18,"```python
+from fractions import Fraction
+
+a = Fraction('9.4')
+b = Fraction('8.6')
+answer = a + b
+
+print(answer)
+```",False,18,True
+77342c,D-SUB,"Обчисли: 26,93 - 10,1",16.83,"```python
+from fractions import Fraction
+
+a = Fraction('26.93')
+b = Fraction('10.1')
+answer = a - b
+
+print(answer)
+```",False,16.83,True
+c44de1,N-DIV-MULTI,Обчисли: 20020 : 5,4004,"```python
+from fractions import Fraction
+
+a = Fraction(20020)
+b = Fraction(5)
+answer = a / b
+
+print(answer)
+```",False,4004,True
+2650b3,N-POWER,Обчисли: 2³ + 3,11,"```python
+from fractions import Fraction
+
+number1 = Fraction(2)
+number2 = Fraction(3)
+result1 = number1 ** 3
+answer = result1 + number2
+```",False,11,True
+f4039d,N-ROUND,Округли число 21816 до тисяч.,22000,"```python
+from fractions import Fraction
+
+number = Fraction(21816)
+thousand = Fraction(1000)
+answer = number // thousand
+
+print(answer)
+```",False,21,False
+c846f7,N-LCM,Знайди найменше спільне кратне чисел 16 і 10.,80,"```python
+from fractions import Fraction
+
+num1 = Fraction(16)
+num2 = Fraction(10)
+
+def gcd(a, b):
+    while(b):
+        a, b = b, a % b
+    return a
+
+def lcm(a, b):
+    return (a * b) // gcd(a, b)
+
+answer = lcm(num1, num2)
+```",False,80,True
+039e25,D-ADD,"Обчисли: 9,6 + 9,5",19.1,"```python
+from fractions import Fraction
+
+a = Fraction('9.6')
+b = Fraction('9.5')
+answer = a + b
+
+print(answer)
+```",False,19.1,True
+cda984,WORD-2,Продали 8 квитків для дітей по 21 грн і 11 квитків для дорослих по 40 грн. Скільки гривень виручили?,608,"```python
+from fractions import Fraction
+
+tickets_for_children = 8
+price_for_children = Fraction(21)
+tickets_for_adults = 11
+price_for_adults = Fraction(40)
+
+revenue_from_children = tickets_for_children * price_for_children
+revenue_from_adults = tickets_for_adults * price_for_adults
+
+total_revenue = revenue_from_children + revenue_from_adults
+
+print(total_revenue)
+```",False,608,True
+82fc5b,G-PERIM,Периметр квадратної ділянки дорівнює 64 м. Знайди довжину сторони.,16,"```python
+from fractions import Fraction
+
+perimeter = Fraction(64)
+side = perimeter / 4
+answer = side
+```",False,16,True
+a0ff79,AVG,"У кількох відрах було води: 2 л, 9 л, 13 л. Скільки літрів води в середньому було в одному відрі?",8,"```python
+from fractions import Fraction
+
+volume1 = Fraction(2)
+volume2 = Fraction(9)
+volume3 = Fraction(13)
+
+total_volume = volume1 + volume2 + volume3
+num_bottles = 3
+
+average_volume = total_volume / num_bottles
+
+print(average_volume)
+```",False,8,True
+208e7c,N-DIVREM,Знайди неповну частку від ділення 98 на 5.,19,"```python
+from fractions import Fraction
+
+numerator = 98
+denominator = 5
+answer = Fraction(numerator) // denominator
+
+print(answer)
+```",False,19,True
+3c981c,N-GCD,Знайди найбільший спільний дільник чисел 80 і 112.,16,"```python
+from fractions import gcd
+
+a = Fraction(80)
+b = Fraction(112)
+
+answer = gcd(a, b)
+
+print(answer)
+```",False,112,False
+573bd1,G-VOL,"Контейнер має форму прямокутного паралелепіпеда з довжиною 8 м, шириною 4 м і висотою 3 м. Знайди його об'єм.",96,"```python
+from fractions import Fraction
+
+length = Fraction(8)
+width = Fraction(4)
+height = Fraction(3)
+volume = length * width * height
+
+print(volume)
+```",False,96,True
+d0b638,N-DIV-MULTI,Обчисли: 606 : 2,303,"```python
+from fractions import Fraction
+
+a = Fraction(606)
+b = Fraction(2)
+answer = a / b
+
+print(answer)
+```",False,303,True
+06f304,AVG,"Протягом кількох днів вимірювали довжину тіні дерева: 24 см, 27 см, 26 см, 35 см. Знайди середню довжину тіні в сантиметрах.",28,"```python
+from fractions import Fraction
+
+shadow1 = Fraction(24)
+shadow2 = Fraction(27)
+shadow3 = Fraction(26)
+shadow4 = Fraction(35)
+
+answer = (shadow1 + shadow2 + shadow3 + shadow4) / 4
+
+print(answer)
+```",False,28,True
+98bc7f,N-DIVTEST,"Скільки з чисел 574, 979, 548, 434, 407, 450, 765, 520 діляться на 5?",3,"```python
+from fractions import Fraction
+
+числа = [Fraction('574'), Fraction('979'), Fraction('548'), Fraction('434'), Fraction('407'), Fraction('450'), Fraction('765'), Fraction('520')]
+діляться_на_5 = 0
+
+for число in числа:
+    if число % 5 == 0:
+        діляться_на_5 += 1
+
+answer = діляться_на_5
+```",False,3,True
+8b23f0,N-POWER,Обчисли: 12² + 40,184,"```python
+from fractions import Fraction
+
+number1 = Fraction(12)
+number2 = Fraction(40)
+result = number1**2 + number2
+answer = result
+```",False,184,True
+30e614,G-VOL,"Об'єм прямокутного паралелепіпеда дорівнює 640 см³, площа його основи 80 см². Знайди висоту.",8,"```python
+from fractions import Fraction
+
+volume = Fraction(640)
+base_area = Fraction(80)
+height = volume / base_area
+
+print(height)
+```",False,8,True
+b46ef0,D-SUB,"Обчисли: 14,96 - 4,9",10.06,"```python
+from fractions import Fraction
+
+a = Fraction('14.96')
+b = Fraction('4.9')
+answer = a - b
+
+print(answer)
+```",False,10.06,True
+d3ff77,U-MASS,Переведи 56 кг у грами.,56000,"```python
+kilograms = Fraction(56)
+grams_per_kilogram = 1000
+answer = kilograms * grams_per_kilogram
+```",False,56000,True
+723d82,D-MUL10,"Обчисли: 2,521 × 1000",2521,"```python
+from fractions import Fraction
+
+a = Fraction('2.521')
+b = Fraction('1000')
+answer = a * b
+
+print(answer)
+```",False,2521,True
+61b1c6,N-ROUND,Округли число 622371 до тисяч.,622000,"```python
+from fractions import Fraction
+
+number = Fraction('622371')
+thousand = Fraction('1000')
+quotient = number // thousand
+remainder = number % thousand
+rounded_number = quotient
+
+print(rounded_number)
+```",False,622,False
+5c0dc6,MOTION,"Назустріч одне одному одночасно виїхали два автобуси. Швидкість першого 78 км/год, швидкість другого 56 км/год. Вони зустрілися через 6 год. Яка була початкова відстань між ними, у км?",804,"```python
+speed1 = Fraction(78)
+speed2 = Fraction(56)
+time = Fraction(6)
+answer = (speed1 + speed2) * time
+```",False,804,True
+6c34a5,AVG,"Температура повітря протягом кількох днів: 24 °C, 27 °C, 30 °C, 35 °C. Знайди середню температуру в градусах Цельсія.",29,"```python
+from fractions import Fraction
+
+temp1 = Fraction(24)
+temp2 = Fraction(27)
+temp3 = Fraction(30)
+temp4 = Fraction(35)
+
+sum_temps = temp1 + temp2 + temp3 + temp4
+answer = sum_temps / 4
+
+print(answer)
+```",False,29,True
+7e7bd5,F-REDUCE,На яке найбільше число можна скоротити дріб 42/60?,6,"```python
+from fractions import Fraction
+
+numerator = 42
+denominator = 60
+
+fraction = Fraction(numerator, denominator)
+
+answer = fraction.limit_denominator().numerator
+
+print(answer)
+```",False,7,False
+a509ce,WORD-2,"Першого дня зібрали 94 кг яблук, другого дня зібрали 81 кг. Усі яблука порівну розклали у 7 ящиків. Скільки кілограмів яблук у кожному ящику?",25,"```python
+from fractions import Fraction
+
+day1_apples = Fraction(94)
+day2_apples = Fraction(81)
+total_apples = day1_apples + day2_apples
+num_boxes = 7
+
+apples_per_box = total_apples / num_boxes
+
+print(apples_per_box)
+```",False,25,True
+a5dc58,N-MUL-MULTI,Обчисли: 260 × 96,24960,"```python
+from fractions import Fraction
+
+a = Fraction(260)
+b = Fraction(96)
+answer = a * b
+
+print(answer)
+```",False,24960,True
+46af8c,N-ROUND,Округли число 22435 до тисяч.,22000,"```python
+from fractions import Fraction
+
+number = Fraction(22435)
+thousand = Fraction(20000)
+answer = number // thousand
+
+print(answer)
+```",False,1,False
+b2ef16,U-LEN,Запиши в сантиметрах: 16 м 5 см.,1605,"```python
+meters = 16
+centimeters = 5
+total_centimeters = meters * 100 + centimeters
+answer = Fraction(total_centimeters)
+```",False,1605,True
+a23b7a,WORD-1,"Заплатили 290 грн за 10 зошитів, усі зошити однакові. Скільки гривень коштує один зошит?",29,"```python
+from fractions import Fraction
+
+total_cost = Fraction(290)
+number_of_notebooks = 10
+cost_per_notebook = total_cost / number_of_notebooks
+answer = cost_per_notebook
+```",False,29,True
+2f8e45,EQ-MUL,Розв'яжи рівняння: x × 12 = 324,27,"```python
+from fractions import Fraction
+
+x = Fraction(324) / Fraction(12)
+answer = x
+```",False,27,True
+1b37ca,N-SUB-MULTI,Обчисли: 850 - 244,606,"```python
+from fractions import Fraction
+
+a = Fraction('850')
+b = Fraction('244')
+answer = a - b
+
+print(answer)
+```",False,606,True
+74bf58,N-SUB-MULTI,Обчисли: 496 - 147,349,"```python
+from fractions import Fraction
+
+a = Fraction('496')
+b = Fraction('147')
+answer = a - b
+
+print(answer)
+```",False,349,True
+4d52f4,MOTION,"Назустріч одне одному одночасно виїхали два велосипедисти. Швидкість першого 13 км/год, швидкість другого 19 км/год. Вони зустрілися через 8 год. Яка була початкова відстань між ними, у км?",256,"```python
+speed1 = Fraction(13)
+speed2 = Fraction(19)
+time = Fraction(8)
+relative_speed = speed1 + speed2
+distance = relative_speed * time
+```",False,2,False
+4c2249,N-DIVTEST,"Скільки з чисел 372, 215, 894, 513, 244, 983, 318, 257 діляться на 2?",4,"```python
+from fractions import Fraction
+
+числа = [Fraction('372'), Fraction('215'), Fraction('894'), Fraction('513'), Fraction('244'), Fraction('983'), Fraction('318'), Fraction('257')]
+answer = 0
+
+for число in числа:
+    if число % 2 == 0:
+        answer += 1
+
+print(answer)
+```",False,4,True
+8e09d8,EQ-ADD-SUB,Розв'яжи рівняння: 21 + x = 466,445,"```python
+from fractions import Fraction
+
+first_number = Fraction(21)
+second_number = Fraction(466)
+answer = second_number - first_number
+```",False,445,True
+2f9e09,D-ADD,"Обчисли: 7,5 + 8,6",16.1,"```python
+from fractions import Fraction
+
+a = Fraction('7.5')
+b = Fraction('8.6')
+answer = a + b
+
+print(answer)
+```",False,16.1,True
+fad0eb,D-SUB,"Обчисли: 21,98 - 3,2",18.78,"```python
+from fractions import Fraction
+
+a = Fraction('21.98')
+b = Fraction('3.2')
+answer = a - b
+
+print(answer)
+```",False,18.78,True
+40b217,AVG,"Протягом кількох днів вимірювали довжину тіні дерева: 20 см, 23 см, 16 см, 17 см, 29 см. Знайди середню довжину тіні в сантиметрах.",21,"```python
+from fractions import Fraction
+
+shadow_lengths = [Fraction(20), Fraction(23), Fraction(16), Fraction(17), Fraction(29)]
+
+sum_shadows = sum(shadow_lengths)
+answer = sum_shadows / len(shadow_lengths)
+
+print(answer)
+```",False,21,True
+31cd1f,EQ-ADD-SUB,Розв'яжи рівняння: 79 + x = 148,69,"```python
+from fractions import Fraction
+
+first_number = Fraction(79)
+second_number = Fraction(148)
+answer = second_number - first_number
+```",False,69,True
+e2f01c,F-MIXED,Запиши неправильний дріб 79/9 мішаним числом. Яка в нього дробова частина?,7/9,"```python
+from fractions import Fraction
+
+numerator = Fraction(79)
+denominator = Fraction(9)
+
+answer = numerator.denominator / denominator
+
+print(answer)
+```",False,1/9,False
+8ff59c,N-ROUND,Округли число 599659 до сотень.,599700,"```python
+from fractions import Fraction
+
+number = Fraction('599659')
+hundreds = number // 1000
+rounded_number = hundreds * 1000
+answer = rounded_number
+```",False,599000,False
+0dbb88,D-SUB,"Обчисли: 12,53 - 7,7",4.83,"```python
+from fractions import Fraction
+
+a = Fraction('12.53')
+b = Fraction('7.7')
+answer = a - b
+
+print(answer)
+```",False,4.83,True
+506210,AVG,"Знайди середнє арифметичне чисел 40, 42 і 47.",43,"```python
+from fractions import Fraction
+
+a = Fraction(40)
+b = Fraction(42)
+c = Fraction(47)
+
+answer = (a + b + c) / 3
+
+print(answer)
+```",False,43,True
+aebf78,U-MASS,Запиши в кілограмах: 3 т 479 кг.,3479,"```python
+from fractions import Fraction
+
+tons = 3
+kilograms = Fraction(479)
+answer = tons * 1000 + kilograms
+```",False,3479,True
+e858e7,AVG,"У кількох відрах було води: 12 л, 16 л, 10 л, 6 л. Скільки літрів води в середньому було в одному відрі?",11,"```python
+from fractions import Fraction
+
+volume1 = Fraction(12)
+volume2 = Fraction(16)
+volume3 = Fraction(10)
+volume4 = Fraction(6)
+
+total_volume = volume1 + volume2 + volume3 + volume4
+number_of_bottles = 4
+average_volume = total_volume / number_of_bottles
+
+print(average_volume)
+```",False,11,True
+48d459,AVG,"Знайди середнє арифметичне чисел 45, 48, 43 і 32.",42,"```python
+from fractions import Fraction
+
+a = Fraction(45)
+b = Fraction(48)
+c = Fraction(43)
+d = Fraction(32)
+
+sum_numbers = a + b + c + d
+answer = sum_numbers / 4
+
+print(answer)
+```",False,42,True
+338cf0,WORD-2,"У їдальні є 4 столи. Біля кожного столу є 7 стільців, а ще є 8 стільців окремо біля стіни. Скільки всього стільців у їдальні?",36,"```python
+from fractions import Fraction
+
+tables = 4
+chairs_at_tables = 7
+chairs_by_wall = 8
+
+total_chairs = Fraction(tables * chairs_at_tables, 1) + Fraction(chairs_by_wall, 1)
+
+answer = total_chairs
+```",False,36,True
+498893,N-ADD-MULTI,Обчисли: 464 + 299,763,"```python
+from fractions import Fraction
+
+a = Fraction('464')
+b = Fraction('299')
+answer = a + b
+
+print(answer)
+```",False,763,True
+02d631,U-TIME,Переведи 10 год у хвилини.,600,"```python
+hours = 10
+minutes = 0
+hours_in_minutes = Fraction(hours * 60, 1)
+answer = hours_in_minutes
+```",False,600,True
+845074,D-ADD,"Обчисли: 8,9 + 2,1",11,"```python
+from fractions import Fraction
+
+a = Fraction('8.9')
+b = Fraction('2.1')
+answer = a + b
+
+print(answer)
+```",False,11,True
+81b477,AVG,"Протягом кількох днів вимірювали довжину тіні дерева: 45 см, 50 см, 43 см, 48 см, 34 см. Знайди середню довжину тіні в сантиметрах.",44,"```python
+from fractions import Fraction
+
+shadow1 = Fraction(45)
+shadow2 = Fraction(50)
+shadow3 = Fraction(43)
+shadow4 = Fraction(48)
+shadow5 = Fraction(34)
+
+answer = (shadow1 + shadow2 + shadow3 + shadow4 + shadow5) / 5
+
+print(answer)
+```",False,44,True
+273210,D-SUB,"Обчисли: 11,23 - 6,4",4.83,"```python
+from fractions import Fraction
+
+a = Fraction('11.23')
+b = Fraction('6.4')
+answer = a - b
+
+print(answer)
+```",False,4.83,True
+395869,G-VOL,"Акваріум має форму прямокутного паралелепіпеда з довжиною 10 дм, шириною 8 дм і висотою 6 дм. Знайди його об'єм.",480,"```python
+from fractions import Fraction
+
+length = Fraction(10)
+width = Fraction(8)
+height = Fraction(6)
+volume = length * width * height
+
+print(volume)
+```",False,480,True
+a0aaaa,U-MASS,Переведи 5500 кг у центнери.,55,"```python
+from fractions import Fraction
+
+kilograms = Fraction(5500)
+centners_per_kilogram = Fraction(100)
+answer = kilograms / centners_per_kilogram
+```",False,55,True
+5ff31b,U-MASS,Запиши в центнерах: 16 т 3 ц.,163,"```python
+from fractions import Fraction
+
+tons = Fraction(16)
+cents = Fraction(3)
+total_kg = (tons * 1000) + cents * 100
+answer = total_kg / 100
+```",False,163,True
+043f9f,N-MUL-MULTI,Обчисли: 93 × 56,5208,"```python
+from fractions import Fraction
+
+a = Fraction(93)
+b = Fraction(56)
+answer = a * b
+
+print(answer)
+```",False,5208,True
+bf04b7,WORD-2,"У магазин привезли 4 ящики, у кожному ящику є 25 яблук. За день продали 3 яблука. Скільки яблук залишилося?",97,"```python
+from fractions import Fraction
+
+ящиків = 4
+яблук_в_ящику = 25
+продано_яблук = Fraction(3)
+
+всього_яблук = Fraction(ящиків * яблук_в_ящику, 1)
+залишилося_яблук = всього_яблук - продано_яблук
+
+print(залишилося_яблук)
+```",False,97,True
+4f54cf,D-MUL10,"Обчисли: 0,076 × 100",7.6,"```python
+from fractions import Fraction
+
+a = Fraction('0.076')
+b = Fraction('100')
+answer = a * b
+
+print(answer)
+```",False,7.6,True
+836fe7,N-ORDER,Обчисли: 48 + 12 × 8,144,"```python
+from fractions import Fraction
+
+a = Fraction('48')
+b = Fraction('12')
+c = Fraction('8')
+
+result = b * c + a
+
+answer = result
+```",False,144,True
+0eabf9,N-SUB-MULTI,Обчисли: 304 - 207,97,"```python
+from fractions import Fraction
+
+a = Fraction('304')
+b = Fraction('207')
+answer = a - b
+
+print(answer)
+```",False,97,True
+c5c428,U-TIME,Запиши в хвилинах: 13 год 9 хв.,789,"```python
+from fractions import Fraction
+
+hours = Fraction(13, 1)
+minutes = Fraction(9, 1)
+
+total_minutes = hours * 60 + minutes
+
+print(total_minutes)
+```",False,789,True
+015045,D-ADD,"Обчисли: 8,3 + 2,8",11.1,"```python
+from fractions import Fraction
+
+a = Fraction('8.3')
+b = Fraction('2.8')
+answer = a + b
+
+print(answer)
+```",False,11.1,True
+75595a,G-PERIM,Периметр квадрата дорівнює 168 м. Знайди довжину сторони.,42,"```python
+from fractions import Fraction
+
+perimeter = Fraction(168)
+side = perimeter / 4
+answer = side
+```",False,42,True
+ff5c37,N-DIVTEST,"Скільки з чисел 478, 608, 845, 274, 962, 338, 775, 925 діляться на 5?",3,"```python
+from fractions import Fraction
+
+числа = [Fraction(478), Fraction(608), Fraction(845), Fraction(274), Fraction(962), Fraction(338), Fraction(775), Fraction(925)]
+діляться_на_5 = 0
+
+for число in числа:
+    if число % 5 == 0:
+        діляться_на_5 += 1
+
+answer = діляться_на_5
+```",False,3,True
+57c7f4,F-REDUCE,Скороти дріб 150/165 повністю. Який чисельник має скорочений дріб?,10,"```python
+from fractions import Fraction
+
+numerator = 150
+denominator = 165
+
+fraction = Fraction(numerator, denominator)
+
+answer = fraction.numerator
+
+print(answer)
+```",False,10,True
+5fc816,N-SUB-MULTI,Обчисли: 655 - 249,406,"```python
+from fractions import Fraction
+
+a = Fraction('655')
+b = Fraction('249')
+answer = a - b
+
+print(answer)
+```",False,406,True
+3f592f,P-PCT,Знайди 75% від числа 192.,144,"```python
+from fractions import Fraction
+
+number = Fraction(192)
+percent = 75
+answer = number * (Fraction(percent, 100))
+
+print(answer)
+```",False,144,True
+b464c5,N-ADD-MULTI,Обчисли: 139 + 483,622,"```python
+from fractions import Fraction
+
+a = Fraction('139')
+b = Fraction('483')
+answer = a + b
+
+print(answer)
+```",False,622,True
+cb07fc,MOTION,"Назустріч одне одному одночасно вирушили два потяги. Швидкість першого 76 км/год, швидкість другого 110 км/год. Вони зустрілися через 6 год. Яка була початкова відстань між ними, у км?",1116,"```python
+speed1 = Fraction(76)
+speed2 = Fraction(110)
+time = Fraction(6)
+relative_speed = speed1 + speed2
+distance = relative_speed * time
+```",False,2,False
+97e625,EQ-MUL,Розв'яжи рівняння: 7 × x = 203,29,"```python
+from fractions import Fraction
+
+x = Fraction(203) / 7
+answer = x
+```",False,29,True
+61d188,WORD-1,"Першою дорогою до школи йти 692 хв, а другою дорогою йти 282 хв. На скільки хвилин перша дорога довша?",410,"```python
+from fractions import Fraction
+
+road1 = Fraction(692)
+road2 = Fraction(282)
+difference = road1 - road2
+answer = difference
+```",False,410,True
+802ed0,P-PCT,"Туристи пройшли 25% маршруту, і це 130 км. Яка довжина всього маршруту в кілометрах?",520,"```python
+from fractions import Fraction
+
+part = Fraction(130, 1)
+percent = Fraction(25, 100)
+answer = part / percent
+
+print(answer)
+```",False,520,True
+11cb4e,D-ADD,"Обчисли: 9,8 + 6,5",16.3,"```python
+from fractions import Fraction
+
+a = Fraction('9.8')
+b = Fraction('6.5')
+answer = a + b
+
+print(answer)
+```",False,16.3,True
+abae35,WORD-1,У залі порівну розставили 264 стільці у 11 рядів. Скільки стільців у кожному ряду?,24,"```python
+from fractions import Fraction
+
+total_chairs = Fraction(264)
+number_of_rows = 11
+chairs_per_row = total_chairs // number_of_rows
+answer = chairs_per_row
+```",False,24,True
+637c11,N-DIV-MULTI,Обчисли: 604 : 2,302,"```python
+from fractions import Fraction
+
+a = Fraction(604)
+b = Fraction(2)
+answer = a / b
+
+print(answer)
+```",False,302,True
+47694d,D-MUL10,"Обчисли: 988,3 × 1000",988300,"```python
+from fractions import Fraction
+
+a = Fraction('988.3')
+b = Fraction('1000')
+answer = a * b
+
+print(answer)
+```",False,988300,True
+cce719,N-ROUND,Округли число 500996 до сотень.,501000,"```python
+from fractions import Fraction
+
+number = Fraction(500996)
+hundreds = number // 100
+rounded_number = hundreds * 100
+answer = rounded_number
+```",False,500900,False
+212751,EQ-MUL,Розв'яжи рівняння: 9 × x = 207,23,"```python
+from fractions import Fraction
+
+x = Fraction(207) / 9
+answer = x
+```",False,23,True
+2dd9de,G-VOL,Знайди об'єм куба з ребром 4 м.,64,"```python
+from fractions import Fraction
+
+edge_length = Fraction(4)
+volume = edge_length ** 3
+
+print(volume)
+```",False,64,True
+e1dfff,N-DIV-MULTI,Обчисли: 5624 : 8,703,"```python
+from fractions import Fraction
+
+a = Fraction(5624)
+b = Fraction(8)
+answer = a / b
+
+print(answer)
+```",False,703,True
+e32159,EQ-ADD-SUB,Розв'яжи рівняння: x - 66 = 248,314,"```python
+from fractions import Fraction
+
+x = Fraction(248) + Fraction(66)
+answer = x
+```",False,314,True
+ded258,D-SUB,"Обчисли: 9,55 - 5,9",3.65,"```python
+from fractions import Fraction
+
+a = Fraction('9.55')
+b = Fraction('5.9')
+answer = a - b
+
+print(answer)
+```",False,3.65,True
+05458f,N-GCD,Знайди найбільший спільний дільник чисел 30 і 54.,6,"```python
+from fractions import gcd
+
+a = 30
+b = 54
+
+answer = gcd(a, b)
+
+print(answer)
+```",False,54,False
+cd926f,F-REDUCE,Скороти дріб 45/120 повністю. Який знаменник має скорочений дріб?,8,"```python
+from fractions import Fraction
+
+numerator = 45
+denominator = 120
+
+fraction = Fraction(numerator, denominator)
+
+answer = fraction.denominator
+
+print(answer)
+```",False,8,True
+c6653c,F-MIXED,Виділи цілу частину неправильного дробу 52/9.,5,"```python
+from fractions import Fraction
+
+numerator = Fraction(52)
+denominator = Fraction(9)
+
+answer = numerator // denominator
+
+print(answer)
+```",False,5,True
+f69e75,N-POWER,Обчисли: 3⁵ - 9,234,"```python
+from fractions import Fraction
+
+number1 = Fraction(3)
+number2 = Fraction(5)
+result1 = number1 ** number2
+number3 = Fraction(9)
+answer = result1 - number3
+```",False,234,True
+1878c0,N-ORDER,Обчисли: 61 + 11 × 7,138,"```python
+from fractions import Fraction
+
+a = Fraction('61')
+b = Fraction('11')
+c = Fraction('7')
+
+result = b * c + a
+
+answer = result
+```",False,138,True
+4b5c1a,N-ADD-MULTI,Обчисли: 339 + 612,951,"```python
+from fractions import Fraction
+
+a = Fraction('339')
+b = Fraction('612')
+answer = a + b
+
+print(answer)
+```",False,951,True
+202cb1,N-MUL-MULTI,Обчисли: 75 × 23,1725,"```python
+from fractions import Fraction
+
+a = Fraction(75)
+b = Fraction(23)
+answer = a * b
+
+print(answer)
+```",False,1725,True
+a981dd,N-DIVREM,Знайди остачу від ділення 183 на 11.,7,"```python
+from fractions import Fraction
+
+numerator = 183
+denominator = 11
+answer = Fraction(numerator) % Fraction(denominator)
+
+print(answer)
+```",False,7,True
+e38161,WORD-2,"Довжина стрічки 898 см. Спершу відрізали 197 см, а потім ще 231 см. Скільки сантиметрів стрічки лишилося?",470,"```python
+from fractions import Fraction
+
+total_length = Fraction(898)
+cut_length_1 = Fraction(197)
+cut_length_2 = Fraction(231)
+
+total_cut = cut_length_1 + cut_length_2
+remaining_length = total_length - total_cut
+
+print(remaining_length)
+```",False,470,True
+19cada,N-MUL-MULTI,Обчисли: 88 × 72,6336,"```python
+from fractions import Fraction
+
+a = Fraction(88)
+b = Fraction(72)
+answer = a * b
+
+print(answer)
+```",False,6336,True
+5ec8df,EQ-MUL,Розв'яжи рівняння: x : 12 = 27,324,"```python
+from fractions import Fraction
+
+x = Fraction(27) * Fraction(12)
+answer = x
+```",False,324,True
+63989a,N-SUB-MULTI,Обчисли: 942 - 729,213,"```python
+from fractions import Fraction
+
+a = Fraction('942')
+b = Fraction('729')
+answer = a - b
+
+print(answer)
+```",False,213,True
+88615e,MOTION,Туристична група йде зі сталою швидкістю 3 км/год. Весь шлях становить 12 км. Скільки годин триває рух?,4,"```python
+speed = Fraction(3)
+distance = Fraction(12)
+answer = distance / speed
+```",False,4,True
+b5fc68,D-ADD,"Обчисли: 2,8 + 9,5",12.3,"```python
+from fractions import Fraction
+
+a = Fraction('2.8')
+b = Fraction('9.5')
+answer = a + b
+
+print(answer)
+```",False,12.3,True
+19ba38,AVG,"Температура повітря протягом кількох днів: 25 °C, 29 °C, 18 °C. Знайди середню температуру в градусах Цельсія.",24,"```python
+from fractions import Fraction
+
+temp1 = Fraction(25)
+temp2 = Fraction(29)
+temp3 = Fraction(18)
+
+answer = (temp1 + temp2 + temp3) / 3
+
+print(answer)
+```",False,24,True
+731258,AVG,"Знайди середнє арифметичне чисел 48, 47, 56 і 53.",51,"```python
+from fractions import Fraction
+
+a = Fraction(48)
+b = Fraction(47)
+c = Fraction(56)
+d = Fraction(53)
+
+sum_numbers = a + b + c + d
+answer = sum_numbers / 4
+
+print(answer)
+```",False,51,True
+c6b667,U-LEN,Переведи 50 м у міліметри.,50000,"```python
+meters = 50
+millimeters_per_meter = 1000
+millimeters = meters * millimeters_per_meter
+answer = Fraction(millimeters)
+```",False,50000,True
+c6c8cf,WORD-2,"Довжина стрічки 208 см. Спершу відрізали 118 см, а потім ще 61 см. Скільки сантиметрів стрічки лишилося?",29,"```python
+from fractions import Fraction
+
+total_length = Fraction(208)
+length_cut_1 = Fraction(118)
+length_cut_2 = Fraction(61)
+
+length_cut = length_cut_1 + length_cut_2
+remaining_length = total_length - length_cut
+
+print(remaining_length)
+```",False,29,True
+f87437,EQ-MUL,Розв'яжи рівняння: 63 : x = 9,7,"```python
+from fractions import Fraction
+
+x = Fraction(63) / Fraction(9)
+answer = x
+```",False,7,True
+a4e03f,N-MUL-MULTI,Обчисли: 169 × 49,8281,"```python
+from fractions import Fraction
+
+a = Fraction(169)
+b = Fraction(49)
+answer = a * b
+
+print(answer)
+```",False,8281,True
+1eef61,N-ORDER,Обчисли: 110 - 18 × 3,56,"```python
+from fractions import Fraction
+
+a = Fraction('110')
+b = Fraction('18')
+c = Fraction('3')
+
+result = b * c - a
+
+answer = result
+```",False,-56,False
+320be3,D-ADD,"Обчисли: 2,8 + 9,3",12.1,"```python
+from fractions import Fraction
+
+a = Fraction('2.8')
+b = Fraction('9.3')
+answer = a + b
+
+print(answer)
+```",False,12.1,True
+1a6688,N-LCM,Знайди найменше спільне кратне чисел 40 і 32.,160,"```python
+from fractions import Fraction
+
+num1 = Fraction(40)
+num2 = Fraction(32)
+
+def gcd(a, b):
+    while(b):
+        a, b = b, a % b
+    return a
+
+def lcm(a, b):
+    return (a * b) // gcd(a, b)
+
+answer = lcm(num1, num2)
+```",False,160,True
+f0248f,N-POWER,Обчисли: 4² - 6,10,"```python
+from fractions import Fraction
+
+number1 = Fraction(4)
+number2 = Fraction(2)
+number3 = Fraction(6)
+
+result1 = number1 ** number2
+result2 = result1 - number3
+answer = result2
+```",False,10,True
+5b9a38,N-GCD,Знайди найбільший спільний дільник чисел 70 і 30.,10,"```python
+from fractions import gcd
+
+a = 70
+b = 30
+
+answer = gcd(a, b)
+
+print(answer)
+```",False,30,False
+e58af8,N-ROUND,Округли число 99432 до тисяч.,99000,"```python
+from fractions import Fraction
+
+number = Fraction(99432)
+thousand = Fraction(1000)
+answer = number // thousand
+
+print(answer)
+```",False,99,False
+9604bf,D-SUB,"Обчисли: 15,16 - 7,5",7.66,"```python
+from fractions import Fraction
+
+a = Fraction('15.16')
+b = Fraction('7.5')
+answer = a - b
+
+print(answer)
+```",False,7.66,True
+9297d6,N-MUL-MULTI,Обчисли: 411 × 56,23016,"```python
+from fractions import Fraction
+
+a = Fraction(411)
+b = Fraction(56)
+answer = a * b
+
+print(answer)
+```",False,23016,True
+ac6856,D-MUL10,"Обчисли: 604,7 : 10",60.47,"```python
+from fractions import Fraction
+
+a = Fraction('604.7')
+b = Fraction('10')
+answer = a / b
+
+print(answer)
+```",False,60.47,True
+ffb95f,G-VOL,"Акваріум має форму прямокутного паралелепіпеда з довжиною 6 дм, шириною 9 дм і висотою 12 дм. Знайди його об'єм.",648,"```python
+from fractions import Fraction
+
+length = Fraction(6)
+width = Fraction(9)
+height = Fraction(12)
+volume = length * width * height
+
+print(volume)
+```",False,648,True
+914fe8,N-ORDER,Обчисли: 15 + 9 × 8,87,"```python
+from fractions import Fraction
+
+a = Fraction(15)
+b = Fraction(9)
+c = Fraction(8)
+
+result = b * c + a
+
+answer = result
+```",False,87,True
+bea757,EQ-MUL,Розв'яжи рівняння: 180 : x = 6,30,"```python
+from fractions import Fraction
+
+x = Fraction(180) / 6
+answer = x
+```",False,30,True
+3a4a7d,U-TIME,Запиши в секундах: 17 хв 37 с.,1057,"```python
+minutes = 17
+seconds = 37
+
+answer = Fraction(minutes * 60 + seconds, 1)
+```",False,1057,True
+8df5db,F-REDUCE,Скороти дріб 30/72 повністю. Який чисельник має скорочений дріб?,5,"```python
+from fractions import Fraction
+
+numerator = 30
+denominator = 72
+
+fraction = Fraction(numerator, denominator)
+
+answer = fraction.numerator
+
+print(answer)
+```",False,5,True
+76542d,D-MUL10,Обчисли: 207 : 10,207/10,"```python
+from fractions import Fraction
+
+a = Fraction('207')
+b = Fraction('10')
+answer = a / b
+
+print(answer)
+```",False,207/10,True
+a0bda4,F-REDUCE,Скороти дріб 140/200 повністю. Який чисельник має скорочений дріб?,7,"```python
+from fractions import Fraction
+
+numerator = 140
+denominator = 200
+
+fraction = Fraction(numerator, denominator)
+
+answer = fraction.numerator
+
+print(answer)
+```",False,7,True
+484e90,F-MIXED,Запиши неправильний дріб 32/3 мішаним числом. Яка в нього дробова частина?,2/3,"```python
+from fractions import Fraction
+
+numerator = Fraction(32)
+denominator = Fraction(3)
+
+answer = numerator // denominator
+remainder = numerator % denominator
+
+print(answer)
+print(Fraction(remainder, denominator))
+```",False,10,False
+35c49c,U-LEN,Переведи 25 см у міліметри.,250,"```python
+centimeters = 25
+millimeters = centimeters * 10
+answer = Fraction(millimeters)
+```",False,250,True
+f655f7,U-LEN,Переведи 36 дм у сантиметри.,360,"```python
+decimeters = 36
+centimeters = decimeters * 10
+answer = Fraction(centimeters)
+```",False,360,True
+02f0ee,N-ADD-MULTI,Обчисли: 806 + 827,1633,"```python
+from fractions import Fraction
+
+a = Fraction('806')
+b = Fraction('827')
+answer = a + b
+
+print(answer)
+```",False,1633,True
+e0ce74,U-LEN,Переведи 25 дм у сантиметри.,250,"```python
+decimeters = 25
+centimeters = decimeters * 10
+answer = Fraction(centimeters)
+```",False,250,True
+2c19d5,U-LEN,Переведи 2 дм у сантиметри.,20,"```python
+decimeters = 2
+centimeters_per_decimeter = 10
+centimeters = decimeters * centimeters_per_decimeter
+answer = Fraction(centimeters)
+```",False,20,True
+1c3e16,N-GCD,Знайди найбільший спільний дільник чисел 48 і 112.,16,"```python
+from fractions import gcd
+
+a = gcd(48, 112)
+```",False,112,False
+02ebb8,N-MUL-MULTI,Обчисли: 19 × 99,1881,"```python
+from fractions import Fraction
+
+a = Fraction(19)
+b = Fraction(99)
+answer = a * b
+
+print(answer)
+```",False,1881,True
+1cf65d,N-DIVREM,Знайди неповну частку від ділення 36 на 5.,7,"```python
+from fractions import Fraction
+
+numerator = 36
+denominator = 5
+answer = Fraction(numerator) // Fraction(denominator)
+
+print(answer)
+```",False,7,True
+0ec0e2,N-SUB-MULTI,Обчисли: 641 - 638,3,"```python
+from fractions import Fraction
+
+a = Fraction('641')
+b = Fraction('638')
+answer = a - b
+
+print(answer)
+```",False,3,True
+146b10,F-REDUCE,Скороти дріб 12/42 повністю. Який знаменник має скорочений дріб?,7,"```python
+from fractions import Fraction
+
+numerator = 12
+denominator = 42
+
+fraction = Fraction(numerator, denominator)
+
+answer = fraction.denominator
+
+print(answer)
+```",False,7,True
+301d28,G-AREA,Площа квадрата дорівнює 529 см². Знайди довжину сторони.,23,"```python
+площа = Fraction(529)
+сторона = плоша**0.5
+print(сторона)
+```",False,1/2,False
+71074e,MOTION,Електричка рухається рівномірно й долає 252 км за 4 год. Знайди швидкість руху в км/год.,63,"```python
+distance = Fraction(252)
+time = Fraction(4)
+speed = distance / time
+```",False,4,False
+80ab2e,N-DIVREM,Знайди неповну частку від ділення 83 на 3.,27,"```python
+from fractions import Fraction
+
+numerator = 83
+denominator = 3
+answer = Fraction(numerator) // denominator
+
+print(answer)
+```",False,27,True
+1d244a,WORD-2,"Довжина стрічки 625 см. Спершу відрізали 89 см, а потім ще 209 см. Скільки сантиметрів стрічки лишилося?",327,"```python
+from fractions import Fraction
+
+total_length = Fraction(625)
+cut_length_1 = Fraction(89)
+cut_length_2 = Fraction(209)
+
+total_cut = cut_length_1 + cut_length_2
+remaining_length = total_length - total_cut
+
+print(remaining_length)
+```",False,327,True
+c32fb1,WORD-2,"У залі є 12 рядів, у кожному ряду є 16 стільців. Вільними залишилося 64 стільці. Скільки стільців зайнято?",128,"```python
+rows = 12
+seats_in_row = 16
+free_seats = 64
+
+total_seats = rows * seats_in_row
+occupied_seats = total_seats - free_seats
+
+print(occupied_seats)
+```",False,128,True
+efa4f9,N-SUB-MULTI,Обчисли: 740 - 495,245,"```python
+from fractions import Fraction
+
+a = Fraction('740')
+b = Fraction('495')
+answer = a - b
+
+print(answer)
+```",False,245,True
+f59d39,N-ROUND,Округли число 118 до десятків.,120,"```python
+from fractions import Fraction
+
+number = Fraction(118)
+rounded_number = number // 10 * 10
+answer = rounded_number
+```",False,110,False
+24921c,F-REDUCE,Скороти дріб 4/16 повністю. Який знаменник має скорочений дріб?,4,"```python
+from fractions import Fraction
+
+numerator = 4
+denominator = 16
+
+fraction = Fraction(numerator, denominator)
+
+answer = fraction.denominator
+
+print(answer)
+```",False,4,True
+10481d,N-DIV-MULTI,Обчисли: 25527 : 3,8509,"```python
+from fractions import Fraction
+
+a = Fraction(25527)
+b = Fraction(3)
+answer = a / b
+
+print(answer)
+```",False,8509,True
+158a59,WORD-2,"Купили 12 пакетів. У кожному пакеті є 4 яблука, а ще окремо є 20 яблук. Скільки всього яблук?",68,"```python
+from fractions import Fraction
+
+packages = 12
+apples_in_package = 4
+extra_apples = 20
+
+total_apples = Fraction(packages * apples_in_package, 1) + Fraction(extra_apples, 1)
+
+answer = total_apples
+```",False,68,True
+dc6438,F-REDUCE,На яке найбільше число можна скоротити дріб 12/48?,12,"```python
+from fractions import Fraction
+
+numerator = 12
+denominator = 48
+
+fraction = Fraction(numerator, denominator)
+
+answer = fraction.numerator
+
+print(answer)
+```",False,1,False
+0452cb,U-LEN,Запиши в сантиметрах: 12 м 34 см.,1234,"```python
+meters = 12
+centimeters = 34
+total_centimeters = meters * 100 + centimeters
+answer = Fraction(total_centimeters)
+```",False,1234,True
+1447cc,EQ-ADD-SUB,Розв'яжи рівняння: 76 + x = 369,293,"```python
+from fractions import Fraction
+
+first_number = Fraction(76)
+second_number = Fraction(369)
+answer = second_number - first_number
+```",False,293,True
+7c57ae,N-GCD,Знайди найбільший спільний дільник чисел 70 і 56.,14,"```python
+from fractions import gcd
+
+a = 70
+b = 56
+
+answer = gcd(a, b)
+
+print(answer)
+```",False,56,False
+458a92,U-TIME,Запиши в хвилинах: 11 год 8 хв.,668,"```python
+from fractions import Fraction
+
+hours = Fraction(11, 1)
+minutes = Fraction(8, 1)
+
+total_minutes = hours * 60 + minutes
+
+print(total_minutes)
+```",False,668,True
+7ec9cb,N-DIVREM,Знайди неповну частку від ділення 34 на 3.,11,"```python
+from fractions import Fraction
+
+numerator = 34
+denominator = 3
+answer = Fraction(numerator) // Fraction(denominator)
+
+print(answer)
+```",False,11,True
+5bd247,N-DIV-MULTI,Обчисли: 616 : 2,308,"```python
+from fractions import Fraction
+
+a = Fraction(616)
+b = Fraction(2)
+answer = a / b
+
+print(answer)
+```",False,308,True
+52cdc0,U-MASS,Запиши в кілограмах: 13 т 700 кг.,13700,"```python
+from fractions import Fraction
+
+tons = 13
+kilograms = Fraction('700')
+answer = tons * 1000 + kilograms
+```",False,13700,True
+5366ec,N-SUB-MULTI,Обчисли: 600 - 281,319,"```python
+from fractions import Fraction
+
+a = Fraction('600')
+b = Fraction('281')
+answer = a - b
+
+print(answer)
+```",False,319,True
+790edb,N-DIVTEST,"Скільки з чисел 707, 612, 817, 268, 334, 427, 106, 324 діляться на 3?",2,"```python
+from fractions import Fraction
+
+числа = [Fraction('707'), Fraction('612'), Fraction('817'), Fraction('268'), Fraction('334'), Fraction('427'), Fraction('106'), Fraction('324')]
+діляться_на_3 = 0
+
+for число in числа:
+    if число % 3 == 0:
+        діляться_на_3 += 1
+
+answer = діляться_на_3
+```",False,2,True
+9b3be0,N-GCD,Знайди найбільший спільний дільник чисел 112 і 42.,14,"```python
+from fractions import gcd
+
+num1 = Fraction(112)
+num2 = Fraction(42)
+
+answer = gcd(num1, num2)
+
+print(answer)
+```",False,2,False
+ecbf31,N-DIVREM,Знайди остачу від ділення 92 на 3.,2,"```python
+from fractions import Fraction
+
+numerator = 92
+denominator = 3
+answer = Fraction(numerator) % Fraction(denominator)
+
+print(answer)
+```",False,2,True
+7b0dc7,N-ORDER,Обчисли: 54 - 8 × 3,30,"```python
+from fractions import Fraction
+
+a = Fraction('54')
+b = Fraction('8')
+c = Fraction('3')
+
+result = a - (b * c)
+
+answer = result
+```",False,30,True
+b5ab3e,N-LCM,Знайди найменше спільне кратне чисел 6 і 16.,48,"```python
+from fractions import Fraction
+
+num1 = Fraction(6)
+num2 = Fraction(16)
+
+def gcd(a, b):
+    while(b):
+        a, b = b, a % b
+    return a
+
+def lcm(a, b):
+    return (a * b) // gcd(a, b)
+
+answer = lcm(num1, num2)
+```",False,48,True
+70706a,U-LEN,Переведи 4300 см у метри.,43,"```python
+centimeters = 4300
+meters = centimeters / 100
+answer = meters
+```",False,43,True
+83f713,N-ROUND,Округли число 774802 до сотень.,774800,"```python
+from fractions import Fraction
+
+number = Fraction(774802)
+hundreds = number // 1000
+rounded_number = hundreds * 1000
+answer = rounded_number
+```",False,774000,False
+4a939d,N-DIVREM,Знайди неповну частку від ділення 193 на 8.,24,"```python
+from fractions import Fraction
+
+numerator = 193
+denominator = 8
+answer = Fraction(numerator) // denominator
+
+print(answer)
+```",False,24,True
+5e933f,N-ORDER,Обчисли: 100 - 14 × 7,2,"```python
+from fractions import Fraction
+
+a = Fraction(100)
+b = Fraction(14)
+c = Fraction(7)
+
+answer = a - (b * c)
+```",False,2,True
+e87c72,P-PCT,Знайди 5% від числа 780.,39,"```python
+from fractions import Fraction
+
+number = Fraction(780)
+percent = 5
+answer = number * (Fraction(percent, 100))
+
+print(answer)
+```",False,39,True
+6e35de,N-DIVTEST,"Скільки з чисел 193, 380, 784, 805, 261, 778, 470, 319 діляться на 10?",2,"```python
+from fractions import Fraction
+
+числа = [Fraction(193), Fraction(380), Fraction(784), Fraction(805), Fraction(261), Fraction(778), Fraction(470), Fraction(319)]
+діляться_на_10 = 0
+
+for число in числа:
+    if число % 10 == 0:
+        діляться_на_10 += 1
+
+answer = діляться_на_10
+```",False,2,True
+571635,N-POWER,Обчисли: 18²,324,"```python
+from fractions import Fraction
+
+number = Fraction(18)
+result = number ** 2
+answer = result
+```",False,324,True
+4ba535,N-DIVREM,Знайди остачу від ділення 54 на 4.,2,"```python
+from fractions import Fraction
+
+numerator = 54
+denominator = 4
+answer = Fraction(numerator) % Fraction(denominator)
+
+print(answer)
+```",False,2,True
+89be9c,N-ADD-MULTI,Обчисли: 886 + 815,1701,"```python
+from fractions import Fraction
+
+a = Fraction('886')
+b = Fraction('815')
+answer = a + b
+
+print(answer)
+```",False,1701,True
+c1e61f,U-MASS,Переведи 17 т у кілограми.,17000,"```python
+from fractions import Fraction
+
+tons = Fraction(17)
+kilograms_per_ton = 1000
+answer = Fraction(tons) * kilograms_per_ton
+```",False,17000,True
+93a83c,AVG,"Протягом кількох днів вимірювали довжину тіні дерева: 23 см, 14 см, 20 см. Знайди середню довжину тіні в сантиметрах.",19,"```python
+from fractions import Fraction
+
+shadow1 = Fraction(23)
+shadow2 = Fraction(14)
+shadow3 = Fraction(20)
+
+average_shadow = (shadow1 + shadow2 + shadow3) / 3
+
+print(average_shadow)
+```",False,19,True
+8dfe3a,N-ROUND,Округли число 37669 до тисяч.,38000,"```python
+from fractions import Fraction
+
+number = Fraction('37669')
+thousand = Fraction('1000')
+answer = number // thousand
+
+print(answer)
+```",False,37,False
+6f797e,N-DIVTEST,"Скільки з чисел 428, 145, 855, 464, 367, 745, 520, 997 діляться на 5?",4,"```python
+from fractions import Fraction
+
+числа = [Fraction(428), Fraction(145), Fraction(855), Fraction(464), Fraction(367), Fraction(745), Fraction(520), Fraction(997)]
+діляться_на_5 = 0
+
+for число in числа:
+    if число % 5 == 0:
+        діляться_на_5 += 1
+
+answer = діляться_на_5
+```",False,4,True
+ad2996,N-LCM,Знайди найменше спільне кратне чисел 8 і 36.,72,"```python
+from fractions import Fraction
+
+num1 = Fraction(8)
+num2 = Fraction(36)
+
+def gcd(a, b):
+    while(b):
+        a, b = b, a % b
+    return a
+
+def lcm(a, b):
+    return (a * b) // gcd(a, b)
+
+answer = lcm(num1, num2)
+```",False,72,True
+1b3aaf,N-ORDER,Обчисли: 49 + 14 × 5,119,"```python
+from fractions import Fraction
+
+a = Fraction('49')
+b = Fraction('14')
+c = Fraction('5')
+
+result = b * c + a
+
+answer = result
+```",False,119,True
+2edc49,D-ADD,"Обчисли: 3,5 + 1,9",5.4,"```python
+from fractions import Fraction
+
+a = Fraction('3.5')
+b = Fraction('1.9')
+answer = a + b
+
+print(answer)
+```",False,5.4,True
+b3eff5,P-PCT,Ціна товару 795 грн. Знижка становить 20% від ціни. Скільки гривень становить знижка?,159,"```python
+from fractions import Fraction
+
+price = Fraction(795)
+discount_percent = 20
+discount = price * (Fraction(discount_percent, 100))
+
+print(discount)
+```",False,159,True
+5d64fb,WORD-1,Один квиток коштує 12 грн. Скільки гривень треба заплатити за 4 квитки?,48,"```python
+from fractions import Fraction
+
+price_one_ticket = Fraction(12)
+number_of_tickets = 4
+total_cost = price_one_ticket * number_of_tickets
+answer = total_cost
+```",False,48,True
+1bd785,WORD-2,"У бібліотеці є 5 полиць, на кожній полиці є 22 книжки. Із них 22 книжки зараз у читачів. Скільки книжок лишилося на полицях?",88,"```python
+from fractions import Fraction
+
+number_of_shelves = 5
+books_on_shelf = 22
+books_in_use = Fraction(22)
+
+total_books_on_shelves = number_of_shelves * books_on_shelf
+remaining_books = total_books_on_shelves - books_in_use
+
+print(remaining_books)
+```",False,88,True
+f85e9b,N-MUL-MULTI,Обчисли: 468 × 64,29952,"```python
+from fractions import Fraction
+
+a = Fraction(468)
+b = Fraction(64)
+answer = a * b
+
+print(answer)
+```",False,29952,True
+50e98d,N-SUB-MULTI,Обчисли: 254 - 147,107,"```python
+from fractions import Fraction
+
+a = Fraction('254')
+b = Fraction('147')
+answer = a - b
+
+print(answer)
+```",False,107,True
+a41f7a,D-SUB,"Обчисли: 23,15 - 16,6",6.55,"```python
+from fractions import Fraction
+
+a = Fraction('23.15')
+b = Fraction('16.6')
+answer = a - b
+
+print(answer)
+```",False,6.55,True
+af2c91,WORD-1,У кожній коробці є 31 олівець. Усього є 8 коробок. Скільки олівців у всіх коробках разом?,248,"```python
+from fractions import Fraction
+
+boxes = 8
+pencils_in_box = 31
+total_pencils = Fraction(boxes * pencils_in_box)
+
+print(total_pencils)
+```",False,248,True
+6a24b2,N-ORDER,Обчисли: 126 - 12 × 7,42,"```python
+from fractions import Fraction
+
+a = Fraction(126)
+b = Fraction(12)
+c = Fraction(7)
+
+answer = a - (b * c)
+```",False,42,True
+d371a2,N-ROUND,Округли число 737 до сотень.,700,"```python
+from fractions import Fraction
+
+number = Fraction('737')
+rounded_number = number // 100 * 100
+answer = rounded_number
+```",False,700,True
+baea42,U-TIME,Переведи 39 хв у секунди.,2340,"```python
+minutes = 39
+hours = 0
+days = 0
+
+minutes_in_second = Fraction(minutes * 60, 1)
+answer = minutes_in_second
+```",False,2340,True
+ea01b4,WORD-1,"З однієї яблуні в саду зібрали 124 яблука, а з іншої зібрали 319 яблук. Скільки яблук зібрали з двох яблунь?",443,"```python
+from fractions import Fraction
+
+apples_one_tree = Fraction(124)
+apples_second_tree = Fraction(319)
+total_apples = apples_one_tree + apples_second_tree
+answer = total_apples
+```",False,443,True
+60581c,N-ADD-MULTI,Обчисли: 558 + 495,1053,"```python
+from fractions import Fraction
+
+a = Fraction('558')
+b = Fraction('495')
+answer = a + b
+
+print(answer)
+```",False,1053,True
+edf178,U-MASS,Запиши в грамах: 3 кг 442 г.,3442,"```python
+from fractions import Fraction
+
+kilograms = Fraction(3)
+grams = Fraction(442)
+answer = kilograms * 1000 + grams
+```",False,3442,True
+cabe9d,U-TIME,Переведи 6 хв у секунди.,360,"```python
+minutes = 6
+hours = 0
+days = 0
+
+seconds_in_minute = Fraction(minutes * 60, 1)
+answer = seconds_in_minute
+```",False,360,True
+d884d5,N-DIVTEST,"Скільки з чисел 753, 942, 665, 182, 431, 669, 196, 332 діляться на 5?",1,"```python
+from fractions import Fraction
+
+числа = [Fraction('753'), Fraction('942'), Fraction('665'), Fraction('182'), Fraction('431'), Fraction('669'), Fraction('196'), Fraction('332')]
+діляться_на_5 = 0
+
+for число in числа:
+    if число % 5 == 0:
+        діляться_на_5 += 1
+
+answer = діляться_на_5
+```",False,1,True
+f54cd1,N-ROUND,Округли число 27457 до тисяч.,27000,"```python
+from fractions import Fraction
+
+number = Fraction('27457')
+thousand = Fraction('1000')
+answer = number // thousand
+
+print(answer)
+```",False,27,False
+16a3d8,MOTION,Електричка рухається рівномірно й долає 104 км за 2 год. Знайди швидкість руху в км/год.,52,"```python
+distance = Fraction('104')
+time = Fraction('2')
+speed = distance / time
+```",False,2,False
+c73c8f,N-POWER,Обчисли: 4²,16,"```python
+from fractions import Fraction
+
+number = Fraction(4)
+result = number ** 2
+answer = result
+```",False,16,True
+45e8f7,D-SUB,"Обчисли: 17,12 - 1,4",15.72,"```python
+from fractions import Fraction
+
+a = Fraction('17.12')
+b = Fraction('1.4')
+answer = a - b
+
+print(answer)
+```",False,15.72,True
+ccd2fa,N-DIVTEST,"Скільки з чисел 290, 581, 336, 875, 429, 956, 743, 781 діляться на 2?",3,"```python
+from fractions import Fraction
+
+числа = [Fraction('290'), Fraction('581'), Fraction('336'), Fraction('875'), Fraction('429'), Fraction('956'), Fraction('743'), Fraction('781')]
+answer = 0
+
+for число in числа:
+    if число % 2 == 0:
+        answer += 1
+
+print(answer)
+```",False,3,True
+e6b3e0,F-REDUCE,Скороти дріб 8/24 повністю. Який чисельник має скорочений дріб?,1,"```python
+from fractions import Fraction
+
+numerator = 8
+denominator = 24
+
+fraction = Fraction(numerator, denominator)
+
+answer = fraction.numerator
+
+print(answer)
+```",False,1,True
+0b8366,D-MUL10,"Обчисли: 1,012 : 1000",0.001012,"```python
+from fractions import Fraction
+
+a = Fraction('1.012')
+b = Fraction('1000')
+answer = a / b
+
+print(answer)
+```",False,0.001012,True
+579dec,EQ-ADD-SUB,Розв'яжи рівняння: x - 64 = 308,372,"```python
+from fractions import Fraction
+
+left = Fraction(64)
+right = Fraction(308)
+answer = right + left
+```",False,372,True
+d43cc5,N-MUL-MULTI,Обчисли: 63 × 35,2205,"```python
+from fractions import Fraction
+
+a = Fraction(63)
+b = Fraction(35)
+answer = a * b
+
+print(answer)
+```",False,2205,True
+b5828d,N-LCM,Знайди найменше спільне кратне чисел 40 і 64.,320,"```python
+from fractions import Fraction
+
+num1 = Fraction(40)
+num2 = Fraction(64)
+
+def gcd(a, b):
+    while(b):
+        a, b = b, a % b
+    return a
+
+def lcm(a, b):
+    return (a * b) // gcd(a, b)
+
+answer = lcm(num1, num2)
+```",False,320,True
+dd6131,N-LCM,Знайди найменше спільне кратне чисел 64 і 24.,192,"```python
+from fractions import Fraction
+
+num1 = Fraction(64)
+num2 = Fraction(24)
+
+def gcd(a, b):
+    while(b):
+        a, b = b, a % b
+    return a
+
+def lcm(a, b):
+    return (a * b) // gcd(a, b)
+
+answer = lcm(num1, num2)
+```",False,192,True
+236204,G-VOL,"Ящик має форму прямокутного паралелепіпеда з довжиною 12 дм, шириною 2 дм і висотою 4 дм. Знайди його об'єм.",96,"```python
+from fractions import Fraction
+
+length = Fraction(12)
+width = Fraction(2)
+height = Fraction(4)
+volume = length * width * height
+
+print(volume)
+```",False,96,True
+4bcb0e,U-TIME,Запиши в хвилинах: 17 год 46 хв.,1066,"```python
+from fractions import Fraction
+
+hours = Fraction(17, 1)
+minutes = Fraction(46, 1)
+
+total_minutes = hours * 60 + minutes
+
+print(total_minutes)
+```",False,1066,True
+faa13e,N-DIV-MULTI,Обчисли: 27921 : 3,9307,"```python
+from fractions import Fraction
+
+a = Fraction(27921)
+b = Fraction(3)
+answer = a / b
+
+print(answer)
+```",False,9307,True
+db813e,N-SUB-MULTI,Обчисли: 332 - 105,227,"```python
+from fractions import Fraction
+
+a = Fraction('332')
+b = Fraction('105')
+answer = a - b
+
+print(answer)
+```",False,227,True
+ed1d9d,N-ADD-MULTI,Обчисли: 797 + 755,1552,"```python
+from fractions import Fraction
+
+a = Fraction('797')
+b = Fraction('755')
+answer = a + b
+
+print(answer)
+```",False,1552,True
+6aad3d,U-LEN,Переведи 2 м у сантиметри.,200,"```python
+meters = 2
+centimeters = meters * 100
+answer = Fraction(centimeters)
+```",False,200,True
+6933df,G-AREA,Площа квадратної ділянки дорівнює 9 м². Знайди довжину сторони.,3,"```python
+площа = Fraction(9)
+сторона = плоша**0.5
+print(сторона)
+```",False,1/2,False
+c4d433,EQ-MUL,Розв'яжи рівняння: x : 10 = 20,200,"```python
+from fractions import Fraction
+
+x = Fraction(20) * Fraction(10)
+answer = x
+```",False,200,True
+706478,U-LEN,Переведи 290 мм у сантиметри.,29,"```python
+millimeters = 290
+centimeters_per_millimeter = 0.1
+centimeters = millimeters * centimeters_per_millimeter
+answer = Fraction(centimeters)
+```",False,29,True
+bcc1a9,N-MUL-MULTI,Обчисли: 96 × 52,4992,"```python
+from fractions import Fraction
+
+a = Fraction(96)
+b = Fraction(52)
+answer = a * b
+
+print(answer)
+```",False,4992,True
+538689,F-MIXED,Виділи цілу частину неправильного дробу 145/12.,12,"```python
+from fractions import Fraction
+
+numerator = Fraction(145)
+denominator = Fraction(12)
+
+answer = numerator // denominator
+
+print(answer)
+```",False,12,True
+0a1dc8,EQ-ADD-SUB,Розв'яжи рівняння: x - 335 = 386,721,"```python
+from fractions import Fraction
+
+x = Fraction(386) + Fraction(335)
+answer = x
+```",False,721,True
+f2ca86,EQ-MUL,Розв'яжи рівняння: x × 14 = 434,31,"```python
+from fractions import Fraction
+
+x = Fraction(434) / Fraction(14)
+answer = x
+```",False,31,True
+fa0d5d,D-MUL10,Обчисли: 103 : 100,103/100,"```python
+from fractions import Fraction
+
+a = Fraction('103')
+b = Fraction('100')
+answer = a / b
+
+print(answer)
+```",False,103/100,True
+65678a,P-PCT,Ціна товару 350 грн. Знижка становить 20% від ціни. Скільки гривень становить знижка?,70,"```python
+from fractions import Fraction
+
+price = Fraction(350)
+discount_percent = Fraction(20, 100)
+discount_amount = price * discount_percent
+
+print(discount_amount)
+```",False,70,True
+32ec90,EQ-ADD-SUB,Розв'яжи рівняння: x + 128 = 162,34,"```python
+from fractions import Fraction
+
+left = Fraction(128)
+right = Fraction(162)
+answer = right - left
+```",False,34,True
+85bed1,N-ORDER,Обчисли: 147 - 18 × 7,21,"```python
+from fractions import Fraction
+
+a = Fraction(147)
+b = Fraction(18)
+c = Fraction(7)
+
+answer = a - (b * c)
+```",False,21,True
+e2cbbb,N-ADD-MULTI,Обчисли: 739 + 656,1395,"```python
+from fractions import Fraction
+
+a = Fraction('739')
+b = Fraction('656')
+answer = a + b
+
+print(answer)
+```",False,1395,True
+1e64d8,U-LEN,Запиши в сантиметрах: 4 дм 4 см.,44,"```python
+decimeters = 4
+centimeters = 4
+total_centimeters = (decimeters * 10) + centimeters
+answer = Fraction(total_centimeters)
+```",False,44,True
+375235,MOTION,Туристична група йде зі сталою швидкістю 3 км/год. Яку відстань подолано за 7 год? Відповідь дай у км.,21,"```python
+speed = Fraction(3)
+time = Fraction(7)
+distance = speed * time
+```",False,7,False
+7d7f7f,MOTION,Катер пливе рівномірно й долає 90 км за 3 год. Знайди швидкість руху в км/год.,30,"```python
+distance = Fraction('90')
+time = Fraction('3')
+speed = distance / time
+```",False,3,False

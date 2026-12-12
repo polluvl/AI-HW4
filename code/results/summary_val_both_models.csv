@@ -1,0 +1,9 @@
+strategy,Gemma-3-4B,MamayLM-4B,note
+direct,0.696,0.739,
+cot,0.833,0.869,
+plan,,0.824,
+pot,0.797,0.775,
+cot_code,,0.797,
+fewshot_cot,0.892,0.918,
+fewshot_pot,0.859,0.853,
+vote3,0.925,0.938,Mamay: fewshot_cot+fewshot_pot+cot_code; Gemma: fewshot_cot+fewshot_pot+cot

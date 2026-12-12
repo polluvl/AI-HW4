@@ -1,0 +1,8 @@
+model,strategy,val_acc,no_answer
+mamay,direct,0.7386,0
+mamay,cot,0.8693,0
+mamay,plan,0.8235,0
+mamay,pot,0.7745,0
+mamay,cot_code,0.7974,0
+mamay,fewshot_cot,0.9183,0
+mamay,fewshot_pot,0.8529,0
